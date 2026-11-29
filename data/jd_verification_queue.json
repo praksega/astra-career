@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T10:43:01.474103+00:00",
+  "updated_at": "2026-11-29T10:46:38.473598+00:00",
   "status": "REVIEW_REQUIRED",
-  "total": 26,
+  "total": 27,
   "verified": 0,
   "fresh_for_review": 2,
-  "older_or_unverified": 24,
+  "older_or_unverified": 25,
   "jobs": [
     {
       "job_id": "greenhouse:8420236",
@@ -97,9 +97,99 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": true,
-      "days_since_posting": 0.89,
+      "days_since_posting": 1.89,
       "verification_blockers": [
         "specialized_experience_not_confirmed",
+        "mandatory_requirements_not_individually_verified",
+        "salary_not_confirmed"
+      ],
+      "blocking_checks": [
+        "all_mandatory_requirements",
+        "minimum_80_percent_evidence_coverage",
+        "seniority",
+        "specialized_skills",
+        "salary_fixed_at_least_12LPA_or_unknown",
+        "posting_date_within_5_days",
+        "official_link"
+      ]
+    },
+    {
+      "job_id": "greenhouse:8411945",
+      "company": "okta",
+      "title": "Sr. Director, Finance, Legal & People Business Systems",
+      "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945",
+      "posting_date": "2026-11-26T03:13:45-05:00",
+      "posting_date_verified": true,
+      "jd_source_available": true,
+      "jd_responsibilities": [
+        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+        "Okta secures identity for people, applications, and AI. We build trusted technology that helps organizations use digital services safely and confidently. Our teams value ownership, clear decisions, strong execution, and thoughtful collaboration across functions and geographies.",
+        "The Senior Director of Finance and Legal Technology will own the strategy, delivery, and operation of the enterprise platforms that support Okta's global Finance and Legal organizations. This leader will partner with senior business executives to simplify core processes, strength",
+        "The role requires a leader who can connect business strategy with architecture and execution. You will lead a global team across product management, engineering, architecture, analysis, and platform operations while building a strong leadership presence in India. You will be acco",
+        "Shared data, integration, workflow, analytics, automation, and AI capabilities that connect Finance and Legal processes across the enterprise.",
+        "Establish an operating rhythm for demand, prioritization, capacity, architecture decisions, portfolio health, and executive reporting."
+      ],
+      "jd_qualifications": [
+        "Legal technology supporting contract lifecycle management, legal operations, matter and e-billing management, entity management, compliance workflows, investigations, records, and knowledge management.",
+        "Embed security, privacy, segregation of duties, audit evidence, data retention, and regulatory requirements into platform design and operating practices.",
+        "15 or more years of experience in enterprise technology, business applications, product engineering, or related disciplines, including at least 7 years leading leaders and globally distributed teams.",
+        "Deep experience in several enterprise capabilities such as ERP, financial planning, close and consolidation, procurement, revenue or billing, incentive compensation, contract lifecycle management, legal operations, matter management, or compliance workflows.",
+        "Strong understanding of finance processes, enterprise data, integrations, and the control requirements of a public company, including SOX-relevant technology controls.",
+        "Experience setting enterprise application architecture direction and making pragmatic decisions across SaaS platforms, custom engineering, integrations, data, and automation."
+      ],
+      "candidate_evidence": [
+        {
+          "category": "reporting_analytics",
+          "jd_terms": [
+            "reporting",
+            "excel"
+          ],
+          "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+        },
+        {
+          "category": "automation",
+          "jd_terms": [
+            "automation"
+          ],
+          "candidate_evidence": "SERCO: seven operational automations"
+        },
+        {
+          "category": "stakeholders",
+          "jd_terms": [
+            "collaborat"
+          ],
+          "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+        },
+        {
+          "category": "program_delivery",
+          "jd_terms": [
+            "implementation",
+            "roadmap"
+          ],
+          "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+        },
+        {
+          "category": "operations",
+          "jd_terms": [
+            "operations"
+          ],
+          "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
+        },
+        {
+          "category": "documentation",
+          "jd_terms": [
+            "uat"
+          ],
+          "candidate_evidence": "SERCO: SOP design, testing and deployment"
+        }
+      ],
+      "potential_gaps": [],
+      "requirements_verified": false,
+      "verified_score": null,
+      "status": "REVIEW_REQUIRED",
+      "fresh_within_5_days": true,
+      "days_since_posting": 3.11,
+      "verification_blockers": [
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
       ],
@@ -166,9 +256,10 @@
       "requirements_verified": false,
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
-      "fresh_within_5_days": true,
-      "days_since_posting": 4.24,
+      "fresh_within_5_days": false,
+      "days_since_posting": 5.24,
       "verification_blockers": [
+        "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
       ],
@@ -251,7 +342,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 7.95,
+      "days_since_posting": 8.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -355,7 +446,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 7.95,
+      "days_since_posting": 8.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -449,7 +540,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 11.02,
+      "days_since_posting": 12.03,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -532,7 +623,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 12.17,
+      "days_since_posting": 13.17,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -627,7 +718,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 16.77,
+      "days_since_posting": 17.77,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -697,7 +788,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 22.13,
+      "days_since_posting": 23.13,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -804,7 +895,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 22.71,
+      "days_since_posting": 23.71,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -877,7 +968,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 23.03,
+      "days_since_posting": 24.04,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -983,7 +1074,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 28.73,
+      "days_since_posting": 29.73,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1075,7 +1166,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 28.75,
+      "days_since_posting": 29.75,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1165,7 +1256,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 29.27,
+      "days_since_posting": 30.27,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1266,7 +1357,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 43.1,
+      "days_since_posting": 44.1,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1326,7 +1417,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 45.05,
+      "days_since_posting": 46.05,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1404,7 +1495,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 51.04,
+      "days_since_posting": 52.04,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1489,7 +1580,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 54.0,
+      "days_since_posting": 55.0,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1566,7 +1657,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 56.94,
+      "days_since_posting": 57.94,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1661,7 +1752,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 63.75,
+      "days_since_posting": 64.76,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1741,7 +1832,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 80.1,
+      "days_since_posting": 81.1,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1843,7 +1934,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 105.95,
+      "days_since_posting": 106.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1939,7 +2030,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 115.83,
+      "days_since_posting": 116.84,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2036,7 +2127,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 177.07,
+      "days_since_posting": 178.07,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2120,7 +2211,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 184.12,
+      "days_since_posting": 185.13,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
@@ -2179,7 +2270,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 414.04,
+      "days_since_posting": 415.04,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2276,7 +2367,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 977.86,
+      "days_since_posting": 978.86,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",

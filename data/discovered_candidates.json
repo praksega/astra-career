@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T10:43:01.474103+00:00",
+  "updated_at": "2026-11-29T10:46:38.473598+00:00",
   "candidates": [
     {
       "id": "greenhouse:8420236",
@@ -114,6 +114,110 @@
           "workday recruiting"
         ],
         "gap_status": "requires_review",
+        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "verification_reasons": [
+        "mandatory_requirements_not_verified",
+        "compensation_not_verified",
+        "minimum_80_percent_requirement_coverage_not_established"
+      ]
+    },
+    {
+      "id": "greenhouse:8411945",
+      "company_board": "okta",
+      "title": "Sr. Director, Finance, Legal & People Business Systems",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945",
+      "source": "greenhouse",
+      "source_date": "2026-11-26T03:13:45-05:00",
+      "date_source": "first_published",
+      "posting_date_verified": true,
+      "matched_keywords": [
+        "business systems",
+        "operational efficiency"
+      ],
+      "matching_method": "title_and_jd",
+      "description_characters": 11723,
+      "jd_text_available_for_scoring": true,
+      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>About Okta</strong></p>\n<p>Okta secures identity for people, applications, and AI. We build trusted technology that helps organizations use digital services safely and confidently. Our teams value ownership, clear decisions, strong execution, and thoughtful collaboration across functions and geographies.</p>\n<p>&nbsp;</p>\n<p><strong>The Role</strong></p>\n<p>The Senior Director of Finance and Legal Technology will own the strategy, delivery, and operation of the enterprise platforms that support Okta's global Finance and Legal organizations. This leader will partner with senior business executi",
+      "jd_details": {
+        "source_url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945",
+        "full_description_available": true,
+        "responsibilities": [
+          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+          "Okta secures identity for people, applications, and AI. We build trusted technology that helps organizations use digital services safely and confidently. Our teams value ownership, clear decisions, strong execution, and thoughtful collaboration across functions and geographies.",
+          "The Senior Director of Finance and Legal Technology will own the strategy, delivery, and operation of the enterprise platforms that support Okta's global Finance and Legal organizations. This leader will partner with senior business executives to simplify core processes, strength",
+          "The role requires a leader who can connect business strategy with architecture and execution. You will lead a global team across product management, engineering, architecture, analysis, and platform operations while building a strong leadership presence in India. You will be acco",
+          "Shared data, integration, workflow, analytics, automation, and AI capabilities that connect Finance and Legal processes across the enterprise.",
+          "Establish an operating rhythm for demand, prioritization, capacity, architecture decisions, portfolio health, and executive reporting."
+        ],
+        "qualifications": [
+          "Legal technology supporting contract lifecycle management, legal operations, matter and e-billing management, entity management, compliance workflows, investigations, records, and knowledge management.",
+          "Embed security, privacy, segregation of duties, audit evidence, data retention, and regulatory requirements into platform design and operating practices.",
+          "15 or more years of experience in enterprise technology, business applications, product engineering, or related disciplines, including at least 7 years leading leaders and globally distributed teams.",
+          "Deep experience in several enterprise capabilities such as ERP, financial planning, close and consolidation, procurement, revenue or billing, incentive compensation, contract lifecycle management, legal operations, matter management, or compliance workflows.",
+          "Strong understanding of finance processes, enterprise data, integrations, and the control requirements of a public company, including SOX-relevant technology controls.",
+          "Experience setting enterprise application architecture direction and making pragmatic decisions across SaaS platforms, custom engineering, integrations, data, and automation."
+        ],
+        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
+        "extraction_method": "keyword_selected_source_paragraphs",
+        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
+      },
+      "status": "unscored_candidate",
+      "jd_evidence": {
+        "score": null,
+        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
+        "capability_categories_matched": 6,
+        "capability_evidence_coverage_pct": 86,
+        "evidence": [
+          {
+            "category": "reporting_analytics",
+            "jd_terms": [
+              "reporting",
+              "excel"
+            ],
+            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+          },
+          {
+            "category": "automation",
+            "jd_terms": [
+              "automation"
+            ],
+            "candidate_evidence": "SERCO: seven operational automations"
+          },
+          {
+            "category": "stakeholders",
+            "jd_terms": [
+              "collaborat"
+            ],
+            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+          },
+          {
+            "category": "program_delivery",
+            "jd_terms": [
+              "implementation",
+              "roadmap"
+            ],
+            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+          },
+          {
+            "category": "operations",
+            "jd_terms": [
+              "operations"
+            ],
+            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
+          },
+          {
+            "category": "documentation",
+            "jd_terms": [
+              "uat"
+            ],
+            "candidate_evidence": "SERCO: SOP design, testing and deployment"
+          }
+        ],
+        "potential_unverified_requirements": [],
+        "gap_status": "no_obvious_platform_gap_detected",
         "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
       },
       "verification_status": "REVIEW_REQUIRED",
