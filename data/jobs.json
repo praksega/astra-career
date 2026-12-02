@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-19T02:31:09Z",
+  "updated_at": "2026-12-02T02:29:48Z",
   "jobs": [
     {
       "id": "loop-ai-strategist-ii-ebb99d0c",
@@ -295,6 +295,32 @@
         "7-10 years directly relevant portfolio experience not established",
         "Pharma market-access domain experience not established"
       ]
+    },
+    {
+      "id": "amazon-10617699",
+      "company": "Amazon",
+      "title": "Program Manager II, Process Improvement, ROW HCP",
+      "location": "Hyderabad",
+      "url": "https://www.amazon.jobs/en/jobs/10617699/program-manager-ii-process-improvement-row-hcp",
+      "requisition_id": "10617699",
+      "score": 85,
+      "score_status": "possible_verified_fresh",
+      "score_breakdown": {
+        "responsibilities": 28,
+        "skills": 21,
+        "seniority": 14,
+        "sector": 7,
+        "geography": 15,
+        "compensation": 0
+      },
+      "evidence_coverage_percent": 95,
+      "date_posted": "2026-12-01",
+      "date_posted_source_url": "https://www.amazon.jobs/en/jobs/10617699/program-manager-ii-process-improvement-row-hcp",
+      "official_url_verified": true,
+      "fixed_salary_inr_lpa": null,
+      "compensation_status": "unknown",
+      "first_shown_date": "2026-12-02",
+      "previously_shown": false
     }
   ],
   "last_run": {
