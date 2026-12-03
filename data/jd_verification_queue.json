@@ -1,12 +1,113 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:42:05.630295+00:00",
+  "updated_at": "2026-12-03T00:49:21.178180+00:00",
   "status": "REVIEW_REQUIRED",
-  "total": 27,
+  "total": 28,
   "verified": 0,
   "fresh_for_review": 2,
-  "older_or_unverified": 25,
+  "older_or_unverified": 26,
   "jobs": [
+    {
+      "job_id": "greenhouse:8432325",
+      "company": "okta",
+      "title": "Senior Product Analyst - Finance (RTR)",
+      "url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325",
+      "posting_date": "2026-12-02T04:50:16-05:00",
+      "posting_date_verified": true,
+      "jd_source_available": true,
+      "jd_responsibilities": [
+        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+        "The Technology, Data, & Intelligence (TDI) organization solves Okta's business challenges by combining everyday employee support with strategic platform engineering. We deliver reliable services, build integrated data systems, and champion AI capabilities - enabling teams to move",
+        "One of the most important components of our operations is an efficient financial system, including seamless processes for the Record-to-Report (R2R) cycle. As a NetSuite R2R Analyst, your role will support and strengthen Okta's financial systems and processes to ensure accuracy, ",
+        "Act as the subject matter expert (SME) for NetSuite functionality in Record-to-Report (R2R) processes, maintaining workflows, configurations, and data integrity to enhance efficiency and compliance (e.g., SOX, GAAP).",
+        "Assist with IT and Treasury operations in configuring, integrating, or supporting Treasury Management Systems (such as Kyriba) as needed, supporting technical implementations and secure bank connectivity projects.",
+        "Lead or participate in R2R-related projects, including implementations, migrations, process improvements, customizations, upgrades, and integrations with NetSuite\u2019s financial modules."
+      ],
+      "jd_qualifications": [
+        "Okta is the leading independent provider of identity solutions for enterprises. With a deep commitment to innovation and customer success, we power and secure digital transformation for the world's biggest brands. We're scaling rapidly, and we\u2019re seeking talented individuals to j",
+        "Bachelor\u2019s degree in Accounting, Finance, Information Systems, or a related field, with over 8 years of technology experience, including 6+ years of hands-on NetSuite expertise in R2R, accounting, or finance roles.",
+        "Strong knowledge of GAAP/IFRS, general ledger management, financial reporting, and hands-on proficiency in NetSuite customizations, SuiteScript, Workflows, Saved Searches, and Dashboards.",
+        "Expertise in key R2R processes, including journal entries, fixed assets, intercompany transactions, multi-currency accounting, and financial reporting.",
+        "Demonstrated proficiency in configuring, customizing, and supporting NetSuite ERP financial modules to streamline R2R workflows.",
+        "Strong analytical abilities, acute attention to detail, and problem-solving skills to handle complex financial processes effectively."
+      ],
+      "candidate_evidence": [
+        {
+          "category": "reporting_analytics",
+          "jd_terms": [
+            "reporting",
+            "dashboard",
+            "excel"
+          ],
+          "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+        },
+        {
+          "category": "process_improvement",
+          "jd_terms": [
+            "process improvement"
+          ],
+          "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
+        },
+        {
+          "category": "automation",
+          "jd_terms": [
+            "automation",
+            "process automation"
+          ],
+          "candidate_evidence": "SERCO: seven operational automations"
+        },
+        {
+          "category": "stakeholders",
+          "jd_terms": [
+            "stakeholder",
+            "cross-functional",
+            "collaborat"
+          ],
+          "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+        },
+        {
+          "category": "program_delivery",
+          "jd_terms": [
+            "project management",
+            "implementation"
+          ],
+          "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+        },
+        {
+          "category": "operations",
+          "jd_terms": [
+            "operations"
+          ],
+          "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
+        },
+        {
+          "category": "documentation",
+          "jd_terms": [
+            "uat"
+          ],
+          "candidate_evidence": "SERCO: SOP design, testing and deployment"
+        }
+      ],
+      "potential_gaps": [],
+      "requirements_verified": false,
+      "verified_score": null,
+      "status": "REVIEW_REQUIRED",
+      "fresh_within_5_days": true,
+      "days_since_posting": 0.62,
+      "verification_blockers": [
+        "mandatory_requirements_not_individually_verified",
+        "salary_not_confirmed"
+      ],
+      "blocking_checks": [
+        "all_mandatory_requirements",
+        "minimum_80_percent_evidence_coverage",
+        "seniority",
+        "specialized_skills",
+        "salary_fixed_at_least_12LPA_or_unknown",
+        "posting_date_within_5_days",
+        "official_link"
+      ]
+    },
     {
       "job_id": "greenhouse:8420238",
       "company": "okta",
@@ -69,7 +170,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": true,
-      "days_since_posting": 1.06,
+      "days_since_posting": 2.27,
       "verification_blockers": [
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
@@ -173,9 +274,10 @@
       "requirements_verified": false,
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
-      "fresh_within_5_days": true,
-      "days_since_posting": 4.26,
+      "fresh_within_5_days": false,
+      "days_since_posting": 5.48,
       "verification_blockers": [
+        "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
@@ -244,7 +346,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 7.61,
+      "days_since_posting": 8.83,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -329,7 +431,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 11.32,
+      "days_since_posting": 12.53,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -355,11 +457,11 @@
       "jd_source_available": true,
       "jd_responsibilities": [
         "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+        "The Technology, Data, & Intelligence (TDI) organization solves Okta's business challenges by combining everyday employee support with strategic platform engineering. We deliver reliable services, build integrated data systems, and champion AI capabilities - enabling teams to move",
         "One of the most important components of our operations is an efficient financial system, including seamless processes for the Record-to-Report (R2R) cycle. As a NetSuite R2R Analyst, your role will support and strengthen Okta's financial systems and processes to ensure accuracy, ",
         "Define and execute the product strategy and roadmap for Record-to-Report (R2R) financial systems, ensuring alignment with enterprise finance goals and compliance standards (SOX, GAAP, IFRS).",
         "Drive end-to-end product delivery for ERP (NetSuite) and Treasury Management System (Kyriba) integrations, optimizing financial workflows, automated reconciliations, and intercompany accounting.",
-        "Partner with cross-functional leadership across Finance, Accounting, IT, and Engineering to prioritize features, define business requirements, and streamline financial close cycles.",
-        "Lead initiatives to integrate GenAI and automation solutions within R2R processes to accelerate month-end close, enhance anomaly detection, and reduce manual reporting efforts."
+        "Partner with cross-functional leadership across Finance, Accounting, IT, and Engineering to prioritize features, define business requirements, and streamline financial close cycles."
       ],
       "jd_qualifications": [
         "Okta is the leading independent provider of identity solutions for enterprises. With a deep commitment to innovation and customer success, we power and secure digital transformation for the world's biggest brands. We're scaling rapidly, and we\u2019re seeking talented individuals to j",
@@ -433,7 +535,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 11.32,
+      "days_since_posting": 12.54,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -527,7 +629,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 14.4,
+      "days_since_posting": 15.61,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -610,7 +712,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 15.54,
+      "days_since_posting": 16.76,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -705,7 +807,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 20.14,
+      "days_since_posting": 21.35,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -775,7 +877,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 25.5,
+      "days_since_posting": 26.71,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -882,7 +984,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 26.08,
+      "days_since_posting": 27.3,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -955,7 +1057,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 26.41,
+      "days_since_posting": 27.62,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1061,7 +1163,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 32.11,
+      "days_since_posting": 33.32,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1153,7 +1255,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 32.13,
+      "days_since_posting": 33.34,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1243,7 +1345,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 32.64,
+      "days_since_posting": 33.86,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1344,7 +1446,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 46.48,
+      "days_since_posting": 47.69,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1404,7 +1506,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 48.42,
+      "days_since_posting": 49.64,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1482,7 +1584,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 54.42,
+      "days_since_posting": 55.63,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1567,7 +1669,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 57.37,
+      "days_since_posting": 58.59,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1644,7 +1746,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 60.31,
+      "days_since_posting": 61.53,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1729,7 +1831,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 60.9,
+      "days_since_posting": 62.12,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1824,7 +1926,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 67.13,
+      "days_since_posting": 68.34,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1926,7 +2028,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 109.32,
+      "days_since_posting": 110.54,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2022,7 +2124,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 119.21,
+      "days_since_posting": 120.42,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2119,7 +2221,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 180.44,
+      "days_since_posting": 181.65,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2203,7 +2305,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 187.5,
+      "days_since_posting": 188.71,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
@@ -2262,7 +2364,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 417.42,
+      "days_since_posting": 418.63,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2359,7 +2461,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 981.23,
+      "days_since_posting": 982.45,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
