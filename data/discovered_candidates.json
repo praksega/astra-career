@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:25:48.786375+00:00",
+  "updated_at": "2026-12-05T10:59:34.174863+00:00",
   "candidates": [
     {
       "id": "greenhouse:8432325",
@@ -1925,105 +1925,6 @@
               "documentation"
             ],
             "candidate_evidence": "SERCO: SOP design, testing and deployment"
-          }
-        ],
-        "potential_unverified_requirements": [],
-        "gap_status": "no_obvious_platform_gap_detected",
-        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
-      },
-      "verification_status": "REVIEW_REQUIRED",
-      "verification_reasons": [
-        "mandatory_requirements_not_verified",
-        "compensation_not_verified",
-        "minimum_80_percent_requirement_coverage_not_established"
-      ]
-    },
-    {
-      "id": "greenhouse:8201176",
-      "company_board": "mongodb",
-      "title": "Senior Technical Program Manager",
-      "location": "Bengaluru",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8201176",
-      "source": "greenhouse",
-      "source_date": "2026-10-01T17:59:46-04:00",
-      "date_source": "first_published",
-      "posting_date_verified": true,
-      "matched_keywords": [
-        "program manager",
-        "continuous improvement",
-        "program management"
-      ],
-      "matching_method": "title_and_jd",
-      "description_characters": 5840,
-      "jd_text_available_for_scoring": true,
-      "description_excerpt": "<p>The HR Technology organization is looking for a seasoned Senior Technical Program Manager to help enable the efficient delivery of technology solutions to meet stakeholder needs.&nbsp; TPMs in the organization enable IT to accelerate business impact and strategically transform how we work with technology and AI.&nbsp;&nbsp;</p>\n<p>As a Senior Technical Program Manager, you will own the successful delivery of complex, cross-functional efforts. You will partner closely with stakeholders across the organization from Human Resources, Legal, Finance and other teams across the business as needed to develop and execute against our overall product vision and business objectives, uncover solutions to technical challenges, and provide data-driven insights that power strategic decision-making for our organization.</p>\n<p>We are looking to speak to candidates who are based in Bengaluru for our hybrid working model.</p>\n<h3>Position Expectations:</h3>\n<ul>\n<li>Execute and improve the processes and tools that inform the daily life of the HR Technology delivery teams</li>\n<li>Drive coordination between product development teams and internal stakeholders to prioritize the team's backlog and pla",
-      "jd_details": {
-        "source_url": "https://www.mongodb.com/careers/job/?gh_jid=8201176",
-        "full_description_available": true,
-        "responsibilities": [
-          "The HR Technology organization is looking for a seasoned Senior Technical Program Manager to help enable the efficient delivery of technology solutions to meet stakeholder needs.\u00a0 TPMs in the organization enable IT to accelerate business impact and strategically transform how we ",
-          "As a Senior Technical Program Manager, you will own the successful delivery of complex, cross-functional efforts. You will partner closely with stakeholders across the organization from Human Resources, Legal, Finance and other teams across the business as needed to develop and e",
-          "Execute and improve the processes and tools that inform the daily life of the HR Technology delivery teams",
-          "Drive coordination between product development teams and internal stakeholders to prioritize the team's backlog and plan its release roadmap",
-          "Identify risks to the team's delivery, mitigating them where possible",
-          "Know when a project/team requires more hands-on management and know when it is time to operationalize and develop a process framework for the project and/or team(s)"
-        ],
-        "qualifications": [
-          "Expand knowledge into new domains by consistently working to gain the requisite technical knowledge required to skillfully manage the complexities, dependencies, and risks associated with HR technology enabled projects",
-          "Experienced with 7+ years working in an PMO and/or engineering organization, whether in technical program management delivery, support, or an analytics role.",
-          "Skilled at managing HR related technical programs end-to-end and working with engineering teams using a variety of program management and agile delivery techniques",
-          "Capable of deep user empathy and adept at balancing product goals and engineering constraints to deliver impactful experiences",
-          "Proficient in grasping the technologies of the HR Technology portfolio, and skilled at identifying the technical interfaces between teams",
-          "Proficient in HR related processes and capabilities, including but not limited to: Talent Management, Learning and Development, Core HCM, Benefits/Compensation and more."
-        ],
-        "overview": "The HR Technology organization is looking for a seasoned Senior Technical Program Manager to help enable the efficient delivery of technology solutions to meet stakeholder needs.\u00a0 TPMs in the organization enable IT to accelerate business impact and strategically transform how we work with technology and AI.",
-        "extraction_method": "keyword_selected_source_paragraphs",
-        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
-      },
-      "status": "unscored_candidate",
-      "jd_evidence": {
-        "score": null,
-        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
-        "capability_categories_matched": 5,
-        "capability_evidence_coverage_pct": 71,
-        "evidence": [
-          {
-            "category": "process_improvement",
-            "jd_terms": [
-              "continuous improvement"
-            ],
-            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-          },
-          {
-            "category": "automation",
-            "jd_terms": [
-              "automation"
-            ],
-            "candidate_evidence": "SERCO: seven operational automations"
-          },
-          {
-            "category": "stakeholders",
-            "jd_terms": [
-              "stakeholder",
-              "cross-functional"
-            ],
-            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          },
-          {
-            "category": "program_delivery",
-            "jd_terms": [
-              "program management",
-              "agile",
-              "roadmap"
-            ],
-            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
-          },
-          {
-            "category": "operations",
-            "jd_terms": [
-              "operations"
-            ],
-            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
           }
         ],
         "potential_unverified_requirements": [],
