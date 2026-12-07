@@ -1,7 +1,117 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T10:40:25.874184+00:00",
+  "updated_at": "2026-12-07T11:52:25.953672+00:00",
   "candidates": [
+    {
+      "id": "greenhouse:8450547",
+      "company_board": "okta",
+      "title": "Senior Business Technology Analyst",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547",
+      "source": "greenhouse",
+      "source_date": "2026-12-07T05:46:08-05:00",
+      "date_source": "first_published",
+      "posting_date_verified": true,
+      "matched_keywords": [
+        "process improvement",
+        "operational efficiency",
+        "performance metrics",
+        "requirements gathering"
+      ],
+      "matching_method": "jd_responsibilities",
+      "description_characters": 9051,
+      "jd_text_available_for_scoring": true,
+      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Get to know Okta</strong></p>\n<p>Okta is The World\u2019s Identity Company. We free everyone to safely use any technology anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure<br>yet flexible access, authentication and automation that transforms how people move through&nbsp;the digital world, putting Identity at the heart of business security and growth. At Okta, we<br>celebrate a variety of perspectives and experiences. We are not looking for someone who&nbsp;checks every single box we\u2019re looking for lifelong learners and people who can make us better&nbsp;with t",
+      "jd_details": {
+        "source_url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547",
+        "full_description_available": true,
+        "responsibilities": [
+          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+          "Okta is The World\u2019s Identity Company. We free everyone to safely use any technology anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication and automation that transforms how people move through\u00a0the digital worl",
+          "We are looking for a Senior Salesforce Product Analyst to join the TDI team and help scale our internal systems with a focus on security and reliability. You will leverage your deep knowledge of CPQ , Sales Cloud, Service Cloud covering everything from leads to quotes to\u00a0provisio",
+          "Requirements Gathering and Analysis:",
+          "Work closely with business stakeholders to understand their requirements and\u00a0challenges, translating them into detailed and actionable user stories.",
+          "Conduct thorough analysis of existing processes and systems to identify\u00a0opportunities for improvement."
+        ],
+        "qualifications": [
+          "Okta is The World\u2019s Identity Company. We free everyone to safely use any technology anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication and automation that transforms how people move through\u00a0the digital worl",
+          "We are looking for a Senior Salesforce Product Analyst to join the TDI team and help scale our internal systems with a focus on security and reliability. You will leverage your deep knowledge of CPQ , Sales Cloud, Service Cloud covering everything from leads to quotes to\u00a0provisio",
+          "Requirements Gathering and Analysis:",
+          "Work closely with business stakeholders to understand their requirements and\u00a0challenges, translating them into detailed and actionable user stories.",
+          "Apply deep knowledge of Salesforce Sales & Service Cloud to enhance the Sales & Support process, provisioning, post-contract activities, and case\u00a0management. Leverage marketing and sales systems to the fullest extent and\u00a0drive industry best practices for B2B enterprise automation",
+          "Salesforce Mastery: 5+ years of hands-on experience as a Business Analyst orImplementation Consultant specializing in Salesforce Sales & Service Cloud"
+        ],
+        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
+        "extraction_method": "keyword_selected_source_paragraphs",
+        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
+      },
+      "status": "unscored_candidate",
+      "jd_evidence": {
+        "score": null,
+        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
+        "capability_categories_matched": 6,
+        "capability_evidence_coverage_pct": 86,
+        "evidence": [
+          {
+            "category": "reporting_analytics",
+            "jd_terms": [
+              "reporting",
+              "dashboard",
+              "metrics",
+              "excel"
+            ],
+            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+          },
+          {
+            "category": "process_improvement",
+            "jd_terms": [
+              "process improvement"
+            ],
+            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
+          },
+          {
+            "category": "automation",
+            "jd_terms": [
+              "automation"
+            ],
+            "candidate_evidence": "SERCO: seven operational automations"
+          },
+          {
+            "category": "stakeholders",
+            "jd_terms": [
+              "stakeholder",
+              "cross-functional",
+              "collaborat"
+            ],
+            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+          },
+          {
+            "category": "program_delivery",
+            "jd_terms": [
+              "implementation"
+            ],
+            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+          },
+          {
+            "category": "documentation",
+            "jd_terms": [
+              "documentation",
+              "requirements gathering"
+            ],
+            "candidate_evidence": "SERCO: SOP design, testing and deployment"
+          }
+        ],
+        "potential_unverified_requirements": [],
+        "gap_status": "no_obvious_platform_gap_detected",
+        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "verification_reasons": [
+        "mandatory_requirements_not_verified",
+        "compensation_not_verified",
+        "minimum_80_percent_requirement_coverage_not_established"
+      ]
+    },
     {
       "id": "greenhouse:8432325",
       "company_board": "okta",
