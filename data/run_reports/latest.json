@@ -1,8 +1,8 @@
 {
   "schema_version": 12,
-  "run_date": "2026-12-02",
-  "run_started_at_utc": "2026-12-02T02:29:48Z",
-  "run_started_at_ist": "2026-12-02T07:59:48+05:30",
+  "run_date": "2026-12-07",
+  "run_started_at_utc": "2026-12-07T02:28:17Z",
+  "run_started_at_ist": "2026-12-07T07:58:17+05:30",
   "coverage_status": "INCOMPLETE",
   "run_status": "PARTIAL",
   "discovery_breadth_status": "DISCOVERY_BREADTH_LOW",
@@ -10,71 +10,94 @@
     "INIT": {
       "repository_reads": 5,
       "read_success": 5,
-      "previous_report_sha": "1307aaf1852be0e158ecca02cdb096a3384c0384"
+      "previous_report_sha": "6757f90c575eae312bd59ed4ee9a14cc665c50c9"
     },
     "DISCOVERY": {
-      "search_queries": 12,
-      "search_batches": 2,
+      "search_queries": 26,
+      "search_batches": 4,
       "source_patterns_attempted": [
         "job-boards.greenhouse.io",
+        "boards.greenhouse.io",
         "jobs.lever.co",
         "jobs.ashbyhq.com",
         "myworkdayjobs.com",
         "jobs.smartrecruiters.com",
         "apply.workable.com",
-        "jobs.citi.com",
         "amazon.jobs",
-        "linkedin.com"
+        "jobs.citi.com",
+        "icims.com",
+        "jobvite.com",
+        "oraclecloud.com",
+        "successfactors.com",
+        "linkedin.com",
+        "indeed.com",
+        "naukri.com",
+        "foundit.in",
+        "instahyre.com",
+        "wellfound.com",
+        "cutshort.io",
+        "hirist.tech",
+        "careers.amgen.com",
+        "Lonza careers"
       ],
       "source_patterns_with_returned_pages": [
         "job-boards.greenhouse.io",
-        "jobs.lever.co",
         "jobs.smartrecruiters.com",
+        "apply.workable.com",
         "jobs.citi.com",
-        "amazon.jobs",
-        "linkedin.com"
+        "oraclecloud.com",
+        "linkedin.com",
+        "indeed.com",
+        "cutshort.io",
+        "careers.amgen.com",
+        "lonza.com",
+        "myworkdayjobs.com"
       ],
-      "blocked_sources": [],
-      "raw_search_result_urls": 15,
-      "raw_returned_individual_urls": 4,
-      "directory_resolved_individual_urls": 5,
-      "notes": "Other ATS and job boards unsearched; directory inventory not counted as individual URLs."
+      "blocked_sources": [
+        "naukri.com"
+      ],
+      "raw_search_result_urls": 31,
+      "notes": "Count of returned search records, not directory inventory; unsearched ATS and incomplete role/location matrix."
     },
     "DEDUPE": {
-      "unique_individual_job_urls_logged": 9,
-      "employer_native_urls_resolved": 9
+      "unique_individual_employer_job_urls_logged": 10,
+      "notes": "Four initial individual jobs, three Instawork directory resolutions, Amgen, Lonza, and Lonza Workday technical specialist. Lonza freelance partner excluded from employer vacancy count; third-party duplicates not counted."
     },
     "JD_VALIDATION": {
-      "direct_pages_opened": 8,
-      "full_jds_read": 5,
+      "direct_individual_open_attempts": 9,
+      "readable_individual_pages": 8,
+      "full_jds_read": 7,
+      "inaccessible_jds": 1,
       "accessible_potentially_relevant_jds": null,
       "pending_accessible_backlog": null,
       "review_coverage_percent": null,
-      "inaccessible_jds": 0,
-      "notes": "Five detailed JDs inspected; three additional OpenFX pages opened but full inspection not established. Bosch engineering excluded by title. Directory leads unresolved."
+      "notes": "Fleet manager page returned but full text not inspected; YouTrip direct page unreadable; remaining directories unresolved. Citi specialist AI/capital markets gap; Eurofins entry-level; Lonza technical specialist excluded by indexed description."
     },
     "MATCHING": {
       "strong": 0,
-      "possible": 1,
+      "possible": 0,
       "new_unverified_leads": 2,
-      "date_unverified_candidates": 3
+      "date_unverified_candidates": 5,
+      "notes": "Amgen displayed December 4 but earlier employer directory shows November 6; original date not established. Instawork product ops and assistant manager already queued."
     },
     "LINKEDIN": {
       "indexed_queries": 4,
-      "indexed_original_post_results": 1,
+      "indexed_original_post_results": 6,
       "direct_original_post_pages_opened": 0,
       "original_timestamps_verified": 0,
-      "posts_published": 0
+      "posts_published": 0,
+      "notes": "Six historical or general hiring posts rejected; two profile results not posts."
     },
     "GITHUB_WRITE": {
       "attempted": true,
       "confirmed": null,
-      "jobs_readback_sha": "8cacec35b415eacb722bd2e640186da254665ac7",
-      "jobs_confirmed": true
+      "private_queue_confirmed": true,
+      "private_queue_additions": 2,
+      "report_readback_pending": true
     },
     "FINAL": {
       "status": "PARTIAL",
-      "reason": "Discovery below target; incomplete JD review and source matrix."
+      "reason": "Discovery below target; incomplete directory resolution and JD review; no fresh qualified matches."
     }
   },
   "github_updates_confirmed": null,
