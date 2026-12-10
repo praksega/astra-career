@@ -1,8 +1,8 @@
 {
   "schema_version": 12,
-  "run_date": "2026-12-07",
-  "run_started_at_utc": "2026-12-07T02:28:17Z",
-  "run_started_at_ist": "2026-12-07T07:58:17+05:30",
+  "run_date": "2026-12-10",
+  "run_started_at_utc": "2026-12-10T02:31:14Z",
+  "run_started_at_ist": "2026-12-10T08:01:14+05:30",
   "coverage_status": "INCOMPLETE",
   "run_status": "PARTIAL",
   "discovery_breadth_status": "DISCOVERY_BREADTH_LOW",
@@ -10,11 +10,11 @@
     "INIT": {
       "repository_reads": 5,
       "read_success": 5,
-      "previous_report_sha": "6757f90c575eae312bd59ed4ee9a14cc665c50c9"
+      "previous_report_sha": "60acc8984be713f04b837395bde8e147498248bc"
     },
     "DISCOVERY": {
-      "search_queries": 26,
-      "search_batches": 4,
+      "search_queries": 19,
+      "search_batches": 2,
       "source_patterns_attempted": [
         "job-boards.greenhouse.io",
         "boards.greenhouse.io",
@@ -24,83 +24,74 @@
         "jobs.smartrecruiters.com",
         "apply.workable.com",
         "amazon.jobs",
-        "jobs.citi.com",
         "icims.com",
         "jobvite.com",
         "oraclecloud.com",
         "successfactors.com",
-        "linkedin.com",
-        "indeed.com",
-        "naukri.com",
-        "foundit.in",
-        "instahyre.com",
-        "wellfound.com",
-        "cutshort.io",
-        "hirist.tech",
-        "careers.amgen.com",
-        "Lonza careers"
+        "bamboohr.com",
+        "darwinbox.com",
+        "keka.com",
+        "linkedin.com"
       ],
       "source_patterns_with_returned_pages": [
         "job-boards.greenhouse.io",
-        "jobs.smartrecruiters.com",
-        "apply.workable.com",
-        "jobs.citi.com",
-        "oraclecloud.com",
-        "linkedin.com",
-        "indeed.com",
-        "cutshort.io",
-        "careers.amgen.com",
-        "lonza.com",
-        "myworkdayjobs.com"
+        "jobs.lever.co",
+        "jobs.ashbyhq.com",
+        "amazon.jobs",
+        "icims.com",
+        "jobvite.com",
+        "keka.com",
+        "linkedin.com"
       ],
-      "blocked_sources": [
-        "naukri.com"
-      ],
-      "raw_search_result_urls": 31,
-      "notes": "Count of returned search records, not directory inventory; unsearched ATS and incomplete role/location matrix."
+      "raw_search_result_urls": 26,
+      "blocked_sources": [],
+      "notes": "Returned records only; directories unresolved; Keka returned templates not jobs. Most matrix cells and boards unsearched."
     },
     "DEDUPE": {
-      "unique_individual_employer_job_urls_logged": 10,
-      "notes": "Four initial individual jobs, three Instawork directory resolutions, Amgen, Lonza, and Lonza Workday technical specialist. Lonza freelance partner excluded from employer vacancy count; third-party duplicates not counted."
+      "unique_individual_employer_job_urls_logged": 6,
+      "duplicate_records": 1
     },
     "JD_VALIDATION": {
-      "direct_individual_open_attempts": 9,
-      "readable_individual_pages": 8,
-      "full_jds_read": 7,
+      "direct_individual_open_attempts": 5,
+      "readable_individual_pages": 4,
+      "full_jds_read": 4,
       "inaccessible_jds": 1,
       "accessible_potentially_relevant_jds": null,
       "pending_accessible_backlog": null,
       "review_coverage_percent": null,
-      "notes": "Fleet manager page returned but full text not inspected; YouTrip direct page unreadable; remaining directories unresolved. Citi specialist AI/capital markets gap; Eurofins entry-level; Lonza technical specialist excluded by indexed description."
+      "exclusions": {
+        "internship": 1,
+        "specialist_payments": 3
+      },
+      "notes": "Ashby requires JavaScript; internship excluded from indexed title; directory leads and related links unresolved."
     },
     "MATCHING": {
       "strong": 0,
       "possible": 0,
-      "new_unverified_leads": 2,
-      "date_unverified_candidates": 5,
-      "notes": "Amgen displayed December 4 but earlier employer directory shows November 6; original date not established. Instawork product ops and assistant manager already queued."
+      "new_unverified_leads": 1,
+      "date_unverified_candidates": 1,
+      "notes": "One older lead with conflicting dates saved privately; one inaccessible operations lead pending."
     },
     "LINKEDIN": {
       "indexed_queries": 4,
-      "indexed_original_post_results": 6,
+      "indexed_original_post_results": 13,
       "direct_original_post_pages_opened": 0,
       "original_timestamps_verified": 0,
       "posts_published": 0,
-      "notes": "Six historical or general hiring posts rejected; two profile results not posts."
+      "notes": "Historical posts and profiles; no independent timestamps."
     },
     "GITHUB_WRITE": {
       "attempted": true,
       "confirmed": null,
       "private_queue_confirmed": true,
-      "private_queue_additions": 2,
+      "private_queue_additions": 1,
       "report_readback_pending": true
     },
     "FINAL": {
       "status": "PARTIAL",
-      "reason": "Discovery below target; incomplete directory resolution and JD review; no fresh qualified matches."
+      "reason": "Low discovery breadth, incomplete matrix and unresolved directories; no fresh qualifying matches."
     }
   },
-  "github_updates_confirmed": null,
   "applications": 0,
-  "outreach": 0
+  "recruiter_outreach": 0
 }
