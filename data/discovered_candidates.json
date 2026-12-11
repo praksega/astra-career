@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T17:05:03.847675+00:00",
+  "updated_at": "2026-12-11T18:29:44.726327+00:00",
   "candidates": [
     {
       "id": "greenhouse:8450547",
       "company_board": "okta",
       "title": "Senior Business Technology Analyst",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450547",
       "source": "greenhouse",
       "source_date": "2026-12-07T05:46:08-05:00",
       "date_source": "first_published",
@@ -23,7 +23,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Get to know Okta</strong></p>\n<p>Okta is The World\u2019s Identity Company. We free everyone to safely use any technology anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure<br>yet flexible access, authentication and automation that transforms how people move through&nbsp;the digital world, putting Identity at the heart of business security and growth. At Okta, we<br>celebrate a variety of perspectives and experiences. We are not looking for someone who&nbsp;checks every single box we\u2019re looking for lifelong learners and people who can make us better&nbsp;with t",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8450547?gh_jid=8450547",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450547",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -117,7 +117,7 @@
       "company_board": "okta",
       "title": "Senior Product Analyst - Finance (RTR)",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432325",
       "source": "greenhouse",
       "source_date": "2026-12-02T04:50:16-05:00",
       "date_source": "first_published",
@@ -132,7 +132,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>The Technology, Data, &amp; Intelligence (TDI) organization solves Okta's business challenges by combining everyday employee support with strategic platform engineering. We deliver reliable services, build integrated data systems, and champion AI capabilities - enabling teams to move faster, make smarter decisions, and drive measurable impact.</p>\n<p>Okta is the leading independent provider of identity solutions for enterprises. With a deep commitment to innovation and customer success, we power and secure digital transformation for the world's biggest brands. We're scaling rapidly, and we\u2019re seeking ",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432325",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -233,7 +233,7 @@
       "company_board": "okta",
       "title": "Sr Product Analyst - Procure to Pay",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420238",
       "source": "greenhouse",
       "source_date": "2026-11-30T13:20:52-05:00",
       "date_source": "first_published",
@@ -246,7 +246,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>The Technology, Data, &amp; Intelligence (TDI) organization solves Okta's business challenges by combining everyday employee support with strategic platform engineering. We deliver reliable services, build integrated data systems, and champion AI capabilities - enabling teams to move faster, make smarter decisions, and drive measurable impact.</p>\n<p><strong>The Opportunity</strong></p>\n<p>Okta seeks a skilled Sr Product Analyst to optimize, configure, and maintain our corporate expense and procurement system. As part of our Business Technology team, you will be responsible for administering platform ",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420238",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -309,127 +309,6 @@
         ],
         "potential_unverified_requirements": [],
         "gap_status": "no_obvious_platform_gap_detected",
-        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
-      },
-      "verification_status": "REVIEW_REQUIRED",
-      "verification_reasons": [
-        "mandatory_requirements_not_verified",
-        "compensation_not_verified",
-        "minimum_80_percent_requirement_coverage_not_established"
-      ]
-    },
-    {
-      "id": "greenhouse:8420236",
-      "company_board": "okta",
-      "title": "Staff Analyst - Workday Techno-Functional Consultant",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8420236?gh_jid=8420236",
-      "source": "greenhouse",
-      "source_date": "2026-11-27T08:23:50-05:00",
-      "date_source": "first_published",
-      "posting_date_verified": true,
-      "matched_keywords": [
-        "stakeholder management",
-        "process improvement",
-        "process automation",
-        "requirements gathering"
-      ],
-      "matching_method": "jd_responsibilities",
-      "description_characters": 14541,
-      "jd_text_available_for_scoring": true,
-      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>&nbsp;</p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\">Okta is seeking a <strong>Staff&nbsp; Analyst \u2013 People Technologies (Workday) </strong>to join our Business Solutions Team. In this critical role, you will partner closely with the People Technology leadership and play a key role in our Workday transformation efforts. As part of a cross-functional team, you will collaborate with stakeholders across People, Payroll, IT, Finance, and international offices to optimize and scale our HR systems and processes.</span></p>\n<p><span style=\"font-family: helvetica, arial, sans-serif;\">This ro",
-      "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8420236?gh_jid=8420236",
-        "full_description_available": true,
-        "responsibilities": [
-          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
-          "Okta is seeking a  Staff\u00a0 Analyst \u2013 People Technologies (Workday)  to join our Business Solutions Team. In this critical role, you will partner closely with the People Technology leadership and play a key role in our Workday transformation efforts. As part of a cross-functional t",
-          "This role is ideal for someone who is passionate about solving complex business challenges, driving innovation through automation, and delivering a best-in-class user experience.",
-          "Strategic Leadership & Delivery \n \n \n End-to-End Solution Delivery:  Spearhead complex Workday initiatives from functional requirements gathering and business process design through technical architecture, testing, and production deployment across HCM, Recruiting, and Performance",
-          "Cross-Functional Stakeholder Management:  Translate high-level HR and Talent acquisition strategies into scalable technical roadmaps, managing project lifecycles, dependencies, and executive expectations.",
-          "Core Functional & BP Ownership:  Serve as the primary functional owner for complex business processes (BPs), condition rules, and eligibility rules across  Core HCM, Recruiting, and Performance ."
-        ],
-        "qualifications": [
-          "This role is ideal for someone who is passionate about solving complex business challenges, driving innovation through automation, and delivering a best-in-class user experience.",
-          "Strategic Leadership & Delivery \n \n \n End-to-End Solution Delivery:  Spearhead complex Workday initiatives from functional requirements gathering and business process design through technical architecture, testing, and production deployment across HCM, Recruiting, and Performance",
-          "Subject Matter Expertise \n \n \n Enterprise Integration Architecture:  Architect, build, and maintain high-volume inbound and outbound integrations connecting Workday with internal systems and external vendors using  Workday Studio, Orchestration, EIB, Core Connectors, and Document",
-          "Workflow Re-Engineering:  Audit and streamline legacy business processes across Recruiting and Performance cycles to reduce administrative bottlenecks and improve end-user experience.",
-          "AI-Driven Talent & Recruiting:  Enable intelligent talent matching, skills-based frameworks, and automated candidate routing within Workday Recruiting and Performance modules to accelerate hiring and internal mobility.",
-          "Analyst Coaching & Upskilling:  Mentor mid-level and junior techno-functional analysts through code reviews, architectural walkthroughs, and hands-on training in Workday Studio, XSLT, and functional configuration."
-        ],
-        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
-        "extraction_method": "keyword_selected_source_paragraphs",
-        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
-      },
-      "status": "unscored_candidate",
-      "jd_evidence": {
-        "score": null,
-        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
-        "capability_categories_matched": 7,
-        "capability_evidence_coverage_pct": 100,
-        "evidence": [
-          {
-            "category": "reporting_analytics",
-            "jd_terms": [
-              "reporting",
-              "dashboard",
-              "excel"
-            ],
-            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-          },
-          {
-            "category": "process_improvement",
-            "jd_terms": [
-              "process improvement"
-            ],
-            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-          },
-          {
-            "category": "automation",
-            "jd_terms": [
-              "automation",
-              "process automation"
-            ],
-            "candidate_evidence": "SERCO: seven operational automations"
-          },
-          {
-            "category": "stakeholders",
-            "jd_terms": [
-              "stakeholder",
-              "cross-functional",
-              "collaborat"
-            ],
-            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          },
-          {
-            "category": "program_delivery",
-            "jd_terms": [
-              "project management",
-              "roadmap"
-            ],
-            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
-          },
-          {
-            "category": "operations",
-            "jd_terms": [
-              "operations"
-            ],
-            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-          },
-          {
-            "category": "documentation",
-            "jd_terms": [
-              "requirements gathering",
-              "user acceptance testing",
-              "uat"
-            ],
-            "candidate_evidence": "SERCO: SOP design, testing and deployment"
-          }
-        ],
-        "potential_unverified_requirements": [
-          "workday recruiting"
-        ],
-        "gap_status": "requires_review",
         "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
       },
       "verification_status": "REVIEW_REQUIRED",
@@ -526,7 +405,7 @@
       "company_board": "okta",
       "title": "People Operations Specialist (Payroll & Compensation )",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8405211?gh_jid=8405211",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
       "source": "greenhouse",
       "source_date": "2026-11-20T06:59:38-05:00",
       "date_source": "first_published",
@@ -541,7 +420,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>People Operations Specialist - Payroll &amp; Compensation&nbsp;</strong></p>\n<p>As a People Operations Specialist, you\u2019ll play a critical role in executing our Shared Services processes and programs supporting the Okta Compensation Team across regions. You will be covering our Global Compensation and Global Payroll landscape including but not limited to employee inquiries, annual programs, recognition programs, onboarding, audits and reporting.&nbsp;&nbsp;&nbsp;</p>\n<p>In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administe",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8405211?gh_jid=8405211",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -625,7 +504,7 @@
       "company_board": "okta",
       "title": "Staff Product Manager - Finance (RTR)",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8405220?gh_jid=8405220",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405220",
       "source": "greenhouse",
       "source_date": "2026-11-20T06:56:04-05:00",
       "date_source": "first_published",
@@ -640,7 +519,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><span style=\"color: #000000;\">The Technology, Data, &amp; Intelligence (TDI) organization solves Okta's business challenges by combining everyday employee support with strategic platform engineering. We deliver reliable services, build integrated data systems, and champion AI capabilities - enabling teams to move faster, make smarter decisions, and drive measurable impact.</span></p>\n<p><span style=\"color: #000000;\">Okta is the leading independent provider of identity solutions for enterprises. With a deep commitment to innovation and customer success, we power and secure digital transformation for th",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8405220?gh_jid=8405220",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405220",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -850,7 +729,7 @@
       "company_board": "okta",
       "title": "Benefits Operations Specialist",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8354829?gh_jid=8354829",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
       "source": "greenhouse",
       "source_date": "2026-11-16T01:40:33-05:00",
       "date_source": "first_published",
@@ -864,7 +743,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>Okta is looking for a Benefits Operations Specialist to support in shaping the employee experience globally by administering thoughtful, business-critical and people-focused programs. You will be a key member of the People Operations team focused on delivering an exceptional employee experience across the People Operations &amp; Benefits teams. The ideal candidate will be a self-starter with great customer service skills and broad knowledge of global employee benefits programs &amp; processes.</p>\n<p>&nbsp;</p>\n<p>People Operations Specialist (Benefits) job description:</p>\n<ul>\n<li>First line support",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8354829?gh_jid=8354829",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -1147,7 +1026,7 @@
       "company_board": "okta",
       "title": "AP & Expenses Projects Analyst",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
       "source": "greenhouse",
       "source_date": "2026-11-05T12:39:49-05:00",
       "date_source": "first_published",
@@ -1162,7 +1041,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>The Opportunity</strong></p>\n<p>The AP &amp; Expenses Projects Analyst will play a key role in driving operational excellence, automation, and project coordination within our Accounts Payable and Employee Expense Management functions. This role sits at the intersection of finance operations and technology, focusing on streamlining processes, identifying efficiency gaps, supporting automation initiatives, and collaborating with cross-functional and global teams.</p>\n<p>&nbsp;</p>\n<p><strong>What you\u2019ll be doing&nbsp;</strong></p>\n<p>&nbsp;</p>\n<ul>\n<li><strong>Process Improvement &amp; Transfor",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -1355,7 +1234,7 @@
       "company_board": "okta",
       "title": "Senior Program Manager",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8260972?gh_jid=8260972",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972",
       "source": "greenhouse",
       "source_date": "2026-10-30T13:09:44-04:00",
       "date_source": "first_published",
@@ -1372,7 +1251,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><div class=\"SingleJob-content\" style=\"line-height: 1.4;\">\n<h3 style=\"line-height: 1.4;\"><strong>The Opportunity</strong></h3>\n<p style=\"line-height: 1.4;\">As a <strong>Senior Program Manager</strong> for the Productivity Engineering team at <strong>Okta</strong>, you will be at the heart of driving strategic business programs, bridging the gap between high-level business strategy, technology execution, and organizational goals. Your primary focus will be leading end-to-end program lifecycles, managing cross-functional delivery, and optimizing performance across the entire enterprise portfolio.</p>\n<p sty",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8260972?gh_jid=8260972",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -1477,7 +1356,7 @@
       "company_board": "okta",
       "title": "Sr. Product Analyst (Xactly)",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8335959?gh_jid=8335959",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335959",
       "source": "greenhouse",
       "source_date": "2026-10-30T12:40:30-04:00",
       "date_source": "first_published",
@@ -1492,7 +1371,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>&nbsp;</p>\n<p><strong>About The Team :&nbsp;</strong></p>\n<p>About Technology Data and Intelligence at OktaAt Okta, the Technology Data and Intelligence (TDI) team drives internal efficiency through secure, scalable, and innovative systems. TDI partners with teams across the company to build and support the infrastructure, automation, and enterprise applications that keep operations running smoothly. Focused on enabling productivity and aligning technology with business goals, TDI plays a vital role in both day-to-day operations and long-term strategic growth</p>\n<p>&nbsp;</p>\n<p>Join the TDI Commissi",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8335959?gh_jid=8335959",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335959",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -1973,7 +1852,7 @@
       "company_board": "okta",
       "title": "Partner Program Manager, APJ",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/8245298?gh_jid=8245298",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8245298",
       "source": "greenhouse",
       "source_date": "2026-10-02T08:10:58-04:00",
       "date_source": "first_published",
@@ -1986,7 +1865,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p data-path-to-node=\"6\">At Okta, partners are a core growth driver. This role sits within the Global Partner Program team, which builds the strategy, tools, and operational muscle that empower our partners to build thriving, high-growth Okta practices.</p>\n<p data-path-to-node=\"7\">We\u2019re looking for an operational <strong data-path-to-node=\"7\" data-index-in-node=\"33\">Partner Program Manager</strong> to take ownership of the global program framework across APJ. While this role aligns with global strategy to ensure consistency and scale, you will be the ultimate regional owner for program adoption, frictio",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8245298?gh_jid=8245298",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8245298",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -2062,7 +1941,7 @@
       "company_board": "okta",
       "title": "Senior Application Development Analyst",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8230852?gh_jid=8230852",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8230852",
       "source": "greenhouse",
       "source_date": "2026-09-25T12:39:18-04:00",
       "date_source": "first_published",
@@ -2078,7 +1957,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>Okta is The World\u2019s Identity Company. We free everyone to safely use any technology anywhere, on any device or app. Our Workforce and Customer Identity Clouds enable secure yet flexible access, authentication, and automation that transforms how people move through the digital world, putting Identity at the heart of business security and growth. At Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box we\u2019re looking for lifelong learners and people who can make us better with their unique experiences. The Technology Data and Intelligence",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8230852?gh_jid=8230852",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8230852",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -2168,11 +2047,121 @@
       ]
     },
     {
+      "id": "greenhouse:8203653",
+      "company_board": "stripe",
+      "title": "Technical Operations Program Manager",
+      "location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203653",
+      "source": "greenhouse",
+      "source_date": "2026-09-18T02:08:55-04:00",
+      "date_source": "first_published",
+      "posting_date_verified": true,
+      "matched_keywords": [
+        "program manager",
+        "process improvement",
+        "program management",
+        "operational excellence"
+      ],
+      "matching_method": "title_and_jd",
+      "description_characters": 5465,
+      "jd_text_available_for_scoring": true,
+      "description_excerpt": "<h2 id=\"about-stripe\">About Stripe</h2>\n<p>Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world\u2019s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and pursue new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.</p>\n<h2 id=\"about-the-team\">About the team</h2>\n<p>As Stripe\u2019s user base and global footprint grow dramatically, we face unique support problems resulting from our scale and the types of businesses we partner with. The Stripe Delivery Center (SDC) strategy will provide operational support and expand Stripe\u2019s portfolio of operational capabilities to meet the growing needs of external users and internal Stripe teams. Our support experience draws on a deep understanding of our products, the financial industry, money movement, and our customers\u2019 products and users. Building this experience requires us to invest significant resources in talented teams of Strip",
+      "jd_details": {
+        "source_url": "https://stripe.com/jobs/search?gh_jid=8203653",
+        "full_description_available": true,
+        "responsibilities": [
+          "As Stripe\u2019s user base and global footprint grow dramatically, we face unique support problems resulting from our scale and the types of businesses we partner with. The Stripe Delivery Center (SDC) strategy will provide operational support and expand Stripe\u2019s portfolio of operatio",
+          "We\u2019re looking for dynamic and entrepreneurial leaders who will define our strategy for scaling the Core Payments team, improve operational workflows, and maintain a best-in-class  Operations program . If you like hard problems, are analytical, are comfortable operating with ambig",
+          "Lead end-to-end product launches across multiple regions as an integrated program. Develop and maintain detailed launch plans that serve as the central point of coordination across globally distributed and highly cross-functional teams, including Engineering, Product Management, ",
+          "Drive operational excellence across the product launch lifecycle by designing, improving, and implementing scalable processes that strengthen stakeholder coordination, clarify dependencies, maintain alignment, and support consistent execution across regions.",
+          "Monitor and report on progress through biweekly status updates to senior leadership while maintaining transparent documentation throughout.",
+          "Support cross-functional collaboration by identifying and documenting teams\u2019 responsibilities for product launches, proactively communicating blockers, and providing transparent status updates and relevant documentation, such as product launch Gantt charts, program plans, and sco"
+        ],
+        "qualifications": [
+          "As Stripe\u2019s user base and global footprint grow dramatically, we face unique support problems resulting from our scale and the types of businesses we partner with. The Stripe Delivery Center (SDC) strategy will provide operational support and expand Stripe\u2019s portfolio of operatio",
+          "More than 7 years of total work experience, including 4 to 5 years in program management, consulting, or a similar role within a high-growth technology company, with a strong focus on managing strategic product initiatives from conception through implementation.",
+          "Skill in scheduling, prioritizing tasks, and meeting deadlines to support the timely delivery of products and features.",
+          "Strong stakeholder engagement skills, including high-level planning and ongoing communication to align project goals with operations.",
+          "Experience in program management, consulting, or a similar role within payments or fintech.",
+          "Familiarity with roadmap management tools and planning frameworks, and knowledge of how to apply them to manage projects effectively."
+        ],
+        "overview": "Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world\u2019s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and pursue new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering",
+        "extraction_method": "keyword_selected_source_paragraphs",
+        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
+      },
+      "status": "unscored_candidate",
+      "jd_evidence": {
+        "score": null,
+        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
+        "capability_categories_matched": 6,
+        "capability_evidence_coverage_pct": 86,
+        "evidence": [
+          {
+            "category": "reporting_analytics",
+            "jd_terms": [
+              "excel"
+            ],
+            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+          },
+          {
+            "category": "process_improvement",
+            "jd_terms": [
+              "process improvement",
+              "operational excellence"
+            ],
+            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
+          },
+          {
+            "category": "stakeholders",
+            "jd_terms": [
+              "stakeholder",
+              "cross-functional",
+              "collaborat"
+            ],
+            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+          },
+          {
+            "category": "program_delivery",
+            "jd_terms": [
+              "program management",
+              "project management",
+              "implementation",
+              "roadmap"
+            ],
+            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+          },
+          {
+            "category": "operations",
+            "jd_terms": [
+              "operations"
+            ],
+            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
+          },
+          {
+            "category": "documentation",
+            "jd_terms": [
+              "documentation"
+            ],
+            "candidate_evidence": "SERCO: SOP design, testing and deployment"
+          }
+        ],
+        "potential_unverified_requirements": [],
+        "gap_status": "no_obvious_platform_gap_detected",
+        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "verification_reasons": [
+        "mandatory_requirements_not_verified",
+        "compensation_not_verified",
+        "minimum_80_percent_requirement_coverage_not_established"
+      ]
+    },
+    {
       "id": "greenhouse:8128431",
       "company_board": "okta",
       "title": "Senior Product Analyst - Finance Technology",
       "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/opportunity/8128431?gh_jid=8128431",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8128431",
       "source": "greenhouse",
       "source_date": "2026-08-14T07:57:48-04:00",
       "date_source": "first_published",
@@ -2187,7 +2176,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong><em>About Okta:</em></strong></p>\n<p>Okta is the leading independent provider of identity solutions for enterprises. With a deep commitment to innovation and customer success, we power and secure digital transformation for the world's biggest brands. We're scaling rapidly, and we\u2019re seeking talented individuals to join us in enabling secure and seamless digital experiences.</p>\n<p>One of the most important components of our operations is an efficient financial system, including seamless processes for the Record-to-Report (R2R) cycle. As a NetSuite R2R Analyst, your role will support and streng",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/8128431?gh_jid=8128431",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8128431",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
@@ -2499,7 +2488,7 @@
       "company_board": "okta",
       "title": "People Operations Specialist",
       "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/opportunity/7960157?gh_jid=7960157",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157",
       "source": "greenhouse",
       "source_date": "2026-05-28T03:44:27-04:00",
       "date_source": "first_published",
@@ -2513,7 +2502,7 @@
       "jd_text_available_for_scoring": true,
       "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><h3 data-path-to-node=\"2\">Role Overview</h3>\n<p style=\"text-align: left;\">Are you a seasoned People Ops professional who loves the intersection of HR technology,&nbsp;compliance, and employee experience? We are looking for a high-performing Specialist to join&nbsp;our global team and own critical pillars of our employee journey!&nbsp;In this role, you will be the absolute guardian of our global data integrity and the primary&nbsp;gatekeeper for candidate compliance from hire to retire.</p>\n<h3 data-path-to-node=\"5\">Key Responsibilities</h3>\n<p><strong> Roles (The Mission)</strong></p>\n<ul>\n<li>Lifecycle ",
       "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/opportunity/7960157?gh_jid=7960157",
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157",
         "full_description_available": true,
         "responsibilities": [
           "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
