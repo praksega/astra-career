@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-12T17:08:19.228774+00:00",
+  "run_at_utc": "2026-12-13T16:22:59.252607+00:00",
   "engine": "github_actions_public_ats_v1",
   "source_boards_attempted": 56,
   "source_boards_succeeded": 24,
   "source_boards_failed": 32,
-  "raw_listings_seen": 4527,
-  "individual_screening_records": 4527,
+  "raw_listings_seen": 4523,
+  "individual_screening_records": 4523,
   "screening_reason_counts": {
     "jd_responsibilities": 6,
     "role_not_relevant": 190,
-    "outside_target_locations": 4218,
-    "title_and_jd": 17,
+    "outside_target_locations": 4215,
+    "title_and_jd": 16,
     "excluded_specialist_title": 92,
     "title": 4
   },
-  "location_eligible_jds_screened": 309,
-  "location_eligible_jds_with_500_plus_chars": 308,
-  "unique_role_location_candidates": 27,
-  "full_jds_with_accessible_text": 27,
-  "jd_evidence_maps_generated": 27,
+  "location_eligible_jds_screened": 308,
+  "location_eligible_jds_with_500_plus_chars": 307,
+  "unique_role_location_candidates": 26,
+  "full_jds_with_accessible_text": 26,
+  "jd_evidence_maps_generated": 26,
   "human_or_evidence_scored_full_jds": 0,
   "scored_strong": 0,
   "scored_possible": 0,
   "verified_matches": 0,
-  "review_required": 27,
+  "review_required": 26,
   "rejection_counts": {
-    "unrelated_or_unapproved_location": 4500,
+    "unrelated_or_unapproved_location": 4497,
     "invalid_record": 0
   },
   "coverage_target": 200,
@@ -130,7 +130,7 @@
       "source": "greenhouse",
       "board": "stripe",
       "status": "ok",
-      "count": 734
+      "count": 731
     },
     {
       "source": "greenhouse",
@@ -174,7 +174,7 @@
       "source": "greenhouse",
       "board": "okta",
       "status": "ok",
-      "count": 343
+      "count": 342
     },
     {
       "source": "greenhouse",
@@ -192,13 +192,13 @@
       "source": "greenhouse",
       "board": "brex",
       "status": "ok",
-      "count": 285
+      "count": 288
     },
     {
       "source": "greenhouse",
       "board": "coinbase",
       "status": "ok",
-      "count": 243
+      "count": 245
     },
     {
       "source": "greenhouse",
@@ -223,7 +223,7 @@
       "source": "greenhouse",
       "board": "elastic",
       "status": "ok",
-      "count": 347
+      "count": 341
     },
     {
       "source": "greenhouse",
@@ -249,7 +249,7 @@
       "source": "greenhouse",
       "board": "deliveroo",
       "status": "ok",
-      "count": 185
+      "count": 186
     },
     {
       "source": "greenhouse",
@@ -402,5 +402,5 @@
       "count": 0
     }
   ],
-  "potential_fit_reviews": 24
+  "potential_fit_reviews": 23
 }
