@@ -1,7 +1,51 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:22:59.252607+00:00",
+  "updated_at": "2026-12-14T17:49:15.941763+00:00",
   "candidates": [
+    {
+      "id": "lever:3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "company_board": "cred",
+      "title": "business analyst \u2013 business finance, strategy, and ir",
+      "location": "bengaluru",
+      "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+      "source": "lever",
+      "source_date": "2026-12-11T09:51:03.673000+00:00",
+      "date_source": "createdAt",
+      "posting_date_verified": true,
+      "matched_keywords": [
+        "business analyst"
+      ],
+      "matching_method": "title",
+      "description_characters": 959,
+      "jd_text_available_for_scoring": true,
+      "description_excerpt": "what is CRED?\n\nCRED is an exclusive community for india\u2019s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior.\u00a0\n\nCRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue. a community that constantly strives to become more virtuous in this regard till they finally scale their behavior to create a utopia where being trustworthy is the norm and not the exception.\u00a0to build a community like this requires a community of its own; a community special in its own way, working towards making this vision come true.\u00a0\n\nhere\u2019s a thought experiment: what do you get when you put a group of incredibly passionate and driven people and entrust them with the complete freedom to chase down their goals in a completely uninhibited manner? answer: you get something close to what we have at CRED; CRED just has it better.\u00a0\n",
+      "jd_details": {
+        "source_url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+        "full_description_available": true,
+        "responsibilities": [],
+        "qualifications": [],
+        "overview": "what is CRED?\n\nCRED is an exclusive community for india\u2019s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior.\u00a0\n\nCRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to create a community centered around this virtue",
+        "extraction_method": "keyword_selected_source_paragraphs",
+        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
+      },
+      "status": "unscored_candidate",
+      "jd_evidence": {
+        "score": null,
+        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
+        "capability_categories_matched": 0,
+        "capability_evidence_coverage_pct": 0,
+        "evidence": [],
+        "potential_unverified_requirements": [],
+        "gap_status": "no_obvious_platform_gap_detected",
+        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "verification_reasons": [
+        "mandatory_requirements_not_verified",
+        "compensation_not_verified",
+        "minimum_80_percent_requirement_coverage_not_established"
+      ]
+    },
     {
       "id": "greenhouse:8450547",
       "company_board": "okta",
