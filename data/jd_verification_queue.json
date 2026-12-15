@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:49:15.941763+00:00",
+  "updated_at": "2026-12-15T21:57:14.399226+00:00",
   "status": "REVIEW_REQUIRED",
-  "total": 27,
+  "total": 26,
   "verified": 0,
   "fresh_for_review": 1,
-  "older_or_unverified": 26,
+  "older_or_unverified": 25,
   "jobs": [
     {
       "job_id": "lever:3872db15-6c0d-4711-ad76-85bf935ded1f",
@@ -23,7 +23,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": true,
-      "days_since_posting": 3.33,
+      "days_since_posting": 4.5,
       "verification_blockers": [
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
@@ -117,7 +117,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 7.29,
+      "days_since_posting": 8.47,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -219,7 +219,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 12.33,
+      "days_since_posting": 13.5,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -297,7 +297,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 13.98,
+      "days_since_posting": 15.15,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -367,7 +367,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 20.54,
+      "days_since_posting": 21.71,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -452,7 +452,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 24.24,
+      "days_since_posting": 25.42,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -556,7 +556,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 24.25,
+      "days_since_posting": 25.42,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -650,7 +650,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 27.32,
+      "days_since_posting": 28.49,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -733,7 +733,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 28.46,
+      "days_since_posting": 29.64,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -828,7 +828,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 33.06,
+      "days_since_posting": 34.23,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -906,7 +906,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 38.43,
+      "days_since_posting": 39.6,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1013,7 +1013,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 39.01,
+      "days_since_posting": 40.18,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1086,7 +1086,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 39.33,
+      "days_since_posting": 40.5,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1192,7 +1192,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 45.03,
+      "days_since_posting": 46.2,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1284,7 +1284,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 45.05,
+      "days_since_posting": 46.22,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1374,7 +1374,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 45.56,
+      "days_since_posting": 46.74,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1475,7 +1475,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 59.4,
+      "days_since_posting": 60.57,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1535,7 +1535,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 61.35,
+      "days_since_posting": 62.52,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1620,7 +1620,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 70.29,
+      "days_since_posting": 71.47,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1697,7 +1697,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 73.23,
+      "days_since_posting": 74.41,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1792,7 +1792,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 80.05,
+      "days_since_posting": 81.22,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1894,7 +1894,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 122.24,
+      "days_since_posting": 123.42,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1979,7 +1979,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 157.18,
+      "days_since_posting": 158.36,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2076,7 +2076,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 193.36,
+      "days_since_posting": 194.53,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2160,7 +2160,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 200.42,
+      "days_since_posting": 201.59,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
@@ -2219,104 +2219,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 430.34,
-      "verification_blockers": [
-        "original_posting_not_verified_within_5_days",
-        "mandatory_requirements_not_individually_verified",
-        "salary_not_confirmed"
-      ],
-      "blocking_checks": [
-        "all_mandatory_requirements",
-        "minimum_80_percent_evidence_coverage",
-        "seniority",
-        "specialized_skills",
-        "salary_fixed_at_least_12LPA_or_unknown",
-        "posting_date_within_5_days",
-        "official_link"
-      ]
-    },
-    {
-      "job_id": "greenhouse:4350762006",
-      "company": "instawork",
-      "title": "Product Operations Analyst",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
-      "posting_date": "2024-03-25T10:06:11-04:00",
-      "posting_date_verified": true,
-      "jd_source_available": true,
-      "jd_responsibilities": [
-        "At our labor marketplace tech company, we believe that even in the age of AI, the core of success comes down to good people doing honest work. We're seeking a detail-oriented and automation-savvy Product Operations Analyst to help us optimize our operational processes and ensure ",
-        "Automation Enthusiast:  You're passionate about eliminating manual work through automation. You've built workflows using tools like n8n, Zapier, or Make.com, and you're always looking for the next process to optimize.",
-        "Data-Driven & Analytical:  You're comfortable diving into databases using SQL, analyzing trends in Excel or Google Sheets, and creating dashboards to visualize operational metrics. You use data to drive decisions and measure impact.",
-        "Process Optimizer:  You have a natural instinct for identifying inefficiencies and redesigning processes. You're organized, detail-oriented, and obsessed with creating scalable, repeatable systems.",
-        "Self-Starter & Collaborative:  You can work independently to manage multiple projects while also partnering effectively with cross-functional teams including Biz-Ops, product, sales, and payroll.",
-        "Own Data Quality & Integrity:  Implement and maintain robust processes for validating and verifying data accuracy, consistency, and completeness across all platforms. Develop and enforce data quality standards that become the foundation of operational excellence."
-      ],
-      "jd_qualifications": [
-        "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI.",
-        "Partner Across Functions:  Work closely with Biz-Ops, product management, engineering, billing ops, and sales teams to understand data requirements and operational needs. Collaborate on initiatives that enhance data accessibility and usability for all stakeholders.",
-        "Bachelor's Degree:  Information Technology, Computer Science, Data Analytics, or a related field is preferred but not required if you have equivalent practical experience.",
-        "Scripting & Development Skills:  Experience with Python, JavaScript, or other scripting languages for building custom automation solutions and data processing scripts.",
-        "API & Integration Expertise:  Hands-on experience working with REST APIs, webhooks, and system integrations to connect disparate platforms and automate data flows.",
-        "Data Visualization Skills:  Experience creating dashboards and reports using Tableau, Power BI, Looker, or similar visualization tools to communicate insights to stakeholders."
-      ],
-      "candidate_evidence": [
-        {
-          "category": "reporting_analytics",
-          "jd_terms": [
-            "dashboard",
-            "metrics",
-            "power bi",
-            "sql"
-          ],
-          "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-        },
-        {
-          "category": "process_improvement",
-          "jd_terms": [
-            "process improvement",
-            "operational excellence"
-          ],
-          "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-        },
-        {
-          "category": "automation",
-          "jd_terms": [
-            "automation",
-            "ai tools"
-          ],
-          "candidate_evidence": "SERCO: seven operational automations"
-        },
-        {
-          "category": "stakeholders",
-          "jd_terms": [
-            "stakeholder",
-            "cross-functional",
-            "collaborat"
-          ],
-          "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-        },
-        {
-          "category": "operations",
-          "jd_terms": [
-            "product operations",
-            "operations"
-          ],
-          "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-        },
-        {
-          "category": "documentation",
-          "jd_terms": [
-            "documentation"
-          ],
-          "candidate_evidence": "SERCO: SOP design, testing and deployment"
-        }
-      ],
-      "potential_gaps": [],
-      "requirements_verified": false,
-      "verified_score": null,
-      "status": "REVIEW_REQUIRED",
-      "fresh_within_5_days": false,
-      "days_since_posting": 994.15,
+      "days_since_posting": 431.51,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",

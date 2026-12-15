@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:49:15.941763+00:00",
+  "updated_at": "2026-12-15T21:57:14.399226+00:00",
   "candidates": [
     {
       "id": "lever:3872db15-6c0d-4711-ad76-85bf935ded1f",
@@ -2572,119 +2572,6 @@
               "stakeholder"
             ],
             "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          }
-        ],
-        "potential_unverified_requirements": [],
-        "gap_status": "no_obvious_platform_gap_detected",
-        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
-      },
-      "verification_status": "REVIEW_REQUIRED",
-      "verification_reasons": [
-        "mandatory_requirements_not_verified",
-        "compensation_not_verified",
-        "minimum_80_percent_requirement_coverage_not_established"
-      ]
-    },
-    {
-      "id": "greenhouse:4350762006",
-      "company_board": "instawork",
-      "title": "Product Operations Analyst",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
-      "source": "greenhouse",
-      "source_date": "2024-03-25T10:06:11-04:00",
-      "date_source": "first_published",
-      "posting_date_verified": true,
-      "matched_keywords": [
-        "product operation",
-        "operations analyst",
-        "process improvement",
-        "performance metrics",
-        "operational excellence"
-      ],
-      "matching_method": "title_and_jd",
-      "description_characters": 8435,
-      "jd_text_available_for_scoring": true,
-      "description_excerpt": "<div class=\"content-intro\"><p>Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we\u2019re looking for exceptional talent to reimagine the way the world works.</p></div><p>At our labor marketplace tech company, we believe that even in the age of AI, the core of success comes down to good people doing honest work. We're seeking a detail-oriented and automation-savvy Product Operations Analyst to help us optimize our operational processes and ensure data accuracy across our platforms. This is a fantastic opportunity to grow your career at the intersection of operations, data, and intelligent automation.</p>\n<h4><strong>Who You Are:</strong></h4>\n<ul>\n<li><strong>Automation Enthusiast:</strong> You're passionate about eliminating manual work through automation. You've built workflows using tools like n8n, Zapier, or Make.com, and you're always lookin",
-      "jd_details": {
-        "source_url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
-        "full_description_available": true,
-        "responsibilities": [
-          "At our labor marketplace tech company, we believe that even in the age of AI, the core of success comes down to good people doing honest work. We're seeking a detail-oriented and automation-savvy Product Operations Analyst to help us optimize our operational processes and ensure ",
-          "Automation Enthusiast:  You're passionate about eliminating manual work through automation. You've built workflows using tools like n8n, Zapier, or Make.com, and you're always looking for the next process to optimize.",
-          "Data-Driven & Analytical:  You're comfortable diving into databases using SQL, analyzing trends in Excel or Google Sheets, and creating dashboards to visualize operational metrics. You use data to drive decisions and measure impact.",
-          "Process Optimizer:  You have a natural instinct for identifying inefficiencies and redesigning processes. You're organized, detail-oriented, and obsessed with creating scalable, repeatable systems.",
-          "Self-Starter & Collaborative:  You can work independently to manage multiple projects while also partnering effectively with cross-functional teams including Biz-Ops, product, sales, and payroll.",
-          "Own Data Quality & Integrity:  Implement and maintain robust processes for validating and verifying data accuracy, consistency, and completeness across all platforms. Develop and enforce data quality standards that become the foundation of operational excellence."
-        ],
-        "qualifications": [
-          "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI.",
-          "Partner Across Functions:  Work closely with Biz-Ops, product management, engineering, billing ops, and sales teams to understand data requirements and operational needs. Collaborate on initiatives that enhance data accessibility and usability for all stakeholders.",
-          "Bachelor's Degree:  Information Technology, Computer Science, Data Analytics, or a related field is preferred but not required if you have equivalent practical experience.",
-          "Scripting & Development Skills:  Experience with Python, JavaScript, or other scripting languages for building custom automation solutions and data processing scripts.",
-          "API & Integration Expertise:  Hands-on experience working with REST APIs, webhooks, and system integrations to connect disparate platforms and automate data flows.",
-          "Data Visualization Skills:  Experience creating dashboards and reports using Tableau, Power BI, Looker, or similar visualization tools to communicate insights to stakeholders."
-        ],
-        "overview": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Be",
-        "extraction_method": "keyword_selected_source_paragraphs",
-        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
-      },
-      "status": "unscored_candidate",
-      "jd_evidence": {
-        "score": null,
-        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
-        "capability_categories_matched": 6,
-        "capability_evidence_coverage_pct": 86,
-        "evidence": [
-          {
-            "category": "reporting_analytics",
-            "jd_terms": [
-              "dashboard",
-              "metrics",
-              "power bi",
-              "sql"
-            ],
-            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-          },
-          {
-            "category": "process_improvement",
-            "jd_terms": [
-              "process improvement",
-              "operational excellence"
-            ],
-            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-          },
-          {
-            "category": "automation",
-            "jd_terms": [
-              "automation",
-              "ai tools"
-            ],
-            "candidate_evidence": "SERCO: seven operational automations"
-          },
-          {
-            "category": "stakeholders",
-            "jd_terms": [
-              "stakeholder",
-              "cross-functional",
-              "collaborat"
-            ],
-            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          },
-          {
-            "category": "operations",
-            "jd_terms": [
-              "product operations",
-              "operations"
-            ],
-            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-          },
-          {
-            "category": "documentation",
-            "jd_terms": [
-              "documentation"
-            ],
-            "candidate_evidence": "SERCO: SOP design, testing and deployment"
           }
         ],
         "potential_unverified_requirements": [],
