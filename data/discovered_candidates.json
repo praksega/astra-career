@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:41:56.296377+00:00",
+  "updated_at": "2026-12-18T08:35:47.545786+00:00",
   "candidates": [
     {
       "id": "greenhouse:8354832",
@@ -1368,128 +1368,6 @@
               "operations"
             ],
             "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-          }
-        ],
-        "potential_unverified_requirements": [],
-        "gap_status": "no_obvious_platform_gap_detected",
-        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
-      },
-      "verification_status": "REVIEW_REQUIRED",
-      "verification_reasons": [
-        "mandatory_requirements_not_verified",
-        "compensation_not_verified",
-        "minimum_80_percent_requirement_coverage_not_established"
-      ]
-    },
-    {
-      "id": "greenhouse:8260972",
-      "company_board": "okta",
-      "title": "Senior Program Manager",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972",
-      "source": "greenhouse",
-      "source_date": "2026-10-30T13:09:44-04:00",
-      "date_source": "first_published",
-      "posting_date_verified": true,
-      "matched_keywords": [
-        "program manager",
-        "workflow automation",
-        "performance metrics",
-        "program management",
-        "operational excellence"
-      ],
-      "matching_method": "title_and_jd",
-      "description_characters": 8606,
-      "jd_text_available_for_scoring": true,
-      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><div class=\"SingleJob-content\" style=\"line-height: 1.4;\">\n<h3 style=\"line-height: 1.4;\"><strong>The Opportunity</strong></h3>\n<p style=\"line-height: 1.4;\">As a <strong>Senior Program Manager</strong> for the Productivity Engineering team at <strong>Okta</strong>, you will be at the heart of driving strategic business programs, bridging the gap between high-level business strategy, technology execution, and organizational goals. Your primary focus will be leading end-to-end program lifecycles, managing cross-functional delivery, and optimizing performance across the entire enterprise portfolio.</p>\n<p sty",
-      "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972",
-        "full_description_available": true,
-        "responsibilities": [
-          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
-          "As a  Senior Program Manager  for the Productivity Engineering team at  Okta , you will be at the heart of driving strategic business programs, bridging the gap between high-level business strategy, technology execution, and organizational goals. Your primary focus will be leadin",
-          "In this role, you will actively lead cross-functional program management initiatives, define core project requirements, and drive complex strategic programs to timely completion. You will align key program metrics with leadership objectives, oversee portfolio health, and support ",
-          "End-to-End Program\u00a0 and Project Leadership:  Lead complex, multi-stream programs\u00a0 and projects from initiation through execution and delivery, ensuring clear scope alignment, timeline tracking, and milestone achievements.",
-          "Program Analytics & Reporting:  Define and track core program performance metrics, key health indicators, and business ROI, presenting executive dashboards and status updates to leadership.",
-          "Cross-Functional Stakeholder Alignment:  Collaborate with business leaders, engineering teams, and global stakeholders to gather strategic requirements, resolve trade-offs, and drive enterprise alignment."
-        ],
-        "qualifications": [
-          "In this role, you will actively lead cross-functional program management initiatives, define core project requirements, and drive complex strategic programs to timely completion. You will align key program metrics with leadership objectives, oversee portfolio health, and support ",
-          "Cross-Functional Stakeholder Alignment:  Collaborate with business leaders, engineering teams, and global stakeholders to gather strategic requirements, resolve trade-offs, and drive enterprise alignment.",
-          "Program Leadership Expertise:  5+ years of experience leading complex strategic programs or PMO portfolios in enterprise IT, SaaS, or high-growth technology environments.",
-          "Data-Driven Insights:  High proficiency in tracking program KPIs, performance dashboards, and executive reporting tools (e.g., Jira, Tableau, Power BI, Excel/Sheets) to support decision-making.",
-          "Stakeholder Influence:  Excellent verbal and written communication skills to lead alignment and use persuasion to align senior business partners and external vendors on new processes and business impacts.",
-          "Program Governance & Methodology:  Deep experience with project and program management frameworks (Agile, Waterfall, Hybrid) and PPM/ITSM tooling (Jira, ServiceNow, Asana)."
-        ],
-        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
-        "extraction_method": "keyword_selected_source_paragraphs",
-        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
-      },
-      "status": "unscored_candidate",
-      "jd_evidence": {
-        "score": null,
-        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
-        "capability_categories_matched": 7,
-        "capability_evidence_coverage_pct": 100,
-        "evidence": [
-          {
-            "category": "reporting_analytics",
-            "jd_terms": [
-              "reporting",
-              "dashboard",
-              "metrics",
-              "kpi"
-            ],
-            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-          },
-          {
-            "category": "process_improvement",
-            "jd_terms": [
-              "operational excellence",
-              "process optimization"
-            ],
-            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-          },
-          {
-            "category": "automation",
-            "jd_terms": [
-              "automation",
-              "workflow automation",
-              "ai tools"
-            ],
-            "candidate_evidence": "SERCO: seven operational automations"
-          },
-          {
-            "category": "stakeholders",
-            "jd_terms": [
-              "stakeholder",
-              "cross-functional",
-              "collaborat"
-            ],
-            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          },
-          {
-            "category": "program_delivery",
-            "jd_terms": [
-              "program management",
-              "agile",
-              "roadmap"
-            ],
-            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
-          },
-          {
-            "category": "operations",
-            "jd_terms": [
-              "operations"
-            ],
-            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-          },
-          {
-            "category": "documentation",
-            "jd_terms": [
-              "uat"
-            ],
-            "candidate_evidence": "SERCO: SOP design, testing and deployment"
           }
         ],
         "potential_unverified_requirements": [],

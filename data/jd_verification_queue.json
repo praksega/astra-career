@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:41:56.296377+00:00",
+  "updated_at": "2026-12-18T08:35:47.545786+00:00",
   "status": "REVIEW_REQUIRED",
-  "total": 26,
+  "total": 25,
   "verified": 0,
   "fresh_for_review": 1,
-  "older_or_unverified": 25,
+  "older_or_unverified": 24,
   "jobs": [
     {
       "job_id": "greenhouse:8354832",
@@ -84,7 +84,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": true,
-      "days_since_posting": 0.91,
+      "days_since_posting": 1.91,
       "verification_blockers": [
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
@@ -115,7 +115,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 5.95,
+      "days_since_posting": 6.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -210,7 +210,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 9.91,
+      "days_since_posting": 10.91,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -312,7 +312,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 14.95,
+      "days_since_posting": 15.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -390,7 +390,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 16.6,
+      "days_since_posting": 17.59,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -460,7 +460,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 23.16,
+      "days_since_posting": 24.15,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -545,7 +545,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 26.86,
+      "days_since_posting": 27.86,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -649,7 +649,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 26.87,
+      "days_since_posting": 27.86,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -743,7 +743,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 29.94,
+      "days_since_posting": 30.93,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -826,7 +826,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 31.08,
+      "days_since_posting": 32.08,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -921,7 +921,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 35.68,
+      "days_since_posting": 36.68,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -999,7 +999,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 41.05,
+      "days_since_posting": 42.05,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1106,7 +1106,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 41.63,
+      "days_since_posting": 42.62,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1179,113 +1179,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 41.95,
-      "verification_blockers": [
-        "original_posting_not_verified_within_5_days",
-        "mandatory_requirements_not_individually_verified",
-        "salary_not_confirmed"
-      ],
-      "blocking_checks": [
-        "all_mandatory_requirements",
-        "minimum_80_percent_evidence_coverage",
-        "seniority",
-        "specialized_skills",
-        "salary_fixed_at_least_12LPA_or_unknown",
-        "posting_date_within_5_days",
-        "official_link"
-      ]
-    },
-    {
-      "job_id": "greenhouse:8260972",
-      "company": "okta",
-      "title": "Senior Program Manager",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972",
-      "posting_date": "2026-10-30T13:09:44-04:00",
-      "posting_date_verified": true,
-      "jd_source_available": true,
-      "jd_responsibilities": [
-        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
-        "As a  Senior Program Manager  for the Productivity Engineering team at  Okta , you will be at the heart of driving strategic business programs, bridging the gap between high-level business strategy, technology execution, and organizational goals. Your primary focus will be leadin",
-        "In this role, you will actively lead cross-functional program management initiatives, define core project requirements, and drive complex strategic programs to timely completion. You will align key program metrics with leadership objectives, oversee portfolio health, and support ",
-        "End-to-End Program\u00a0 and Project Leadership:  Lead complex, multi-stream programs\u00a0 and projects from initiation through execution and delivery, ensuring clear scope alignment, timeline tracking, and milestone achievements.",
-        "Program Analytics & Reporting:  Define and track core program performance metrics, key health indicators, and business ROI, presenting executive dashboards and status updates to leadership.",
-        "Cross-Functional Stakeholder Alignment:  Collaborate with business leaders, engineering teams, and global stakeholders to gather strategic requirements, resolve trade-offs, and drive enterprise alignment."
-      ],
-      "jd_qualifications": [
-        "In this role, you will actively lead cross-functional program management initiatives, define core project requirements, and drive complex strategic programs to timely completion. You will align key program metrics with leadership objectives, oversee portfolio health, and support ",
-        "Cross-Functional Stakeholder Alignment:  Collaborate with business leaders, engineering teams, and global stakeholders to gather strategic requirements, resolve trade-offs, and drive enterprise alignment.",
-        "Program Leadership Expertise:  5+ years of experience leading complex strategic programs or PMO portfolios in enterprise IT, SaaS, or high-growth technology environments.",
-        "Data-Driven Insights:  High proficiency in tracking program KPIs, performance dashboards, and executive reporting tools (e.g., Jira, Tableau, Power BI, Excel/Sheets) to support decision-making.",
-        "Stakeholder Influence:  Excellent verbal and written communication skills to lead alignment and use persuasion to align senior business partners and external vendors on new processes and business impacts.",
-        "Program Governance & Methodology:  Deep experience with project and program management frameworks (Agile, Waterfall, Hybrid) and PPM/ITSM tooling (Jira, ServiceNow, Asana)."
-      ],
-      "candidate_evidence": [
-        {
-          "category": "reporting_analytics",
-          "jd_terms": [
-            "reporting",
-            "dashboard",
-            "metrics",
-            "kpi"
-          ],
-          "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-        },
-        {
-          "category": "process_improvement",
-          "jd_terms": [
-            "operational excellence",
-            "process optimization"
-          ],
-          "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-        },
-        {
-          "category": "automation",
-          "jd_terms": [
-            "automation",
-            "workflow automation",
-            "ai tools"
-          ],
-          "candidate_evidence": "SERCO: seven operational automations"
-        },
-        {
-          "category": "stakeholders",
-          "jd_terms": [
-            "stakeholder",
-            "cross-functional",
-            "collaborat"
-          ],
-          "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-        },
-        {
-          "category": "program_delivery",
-          "jd_terms": [
-            "program management",
-            "agile",
-            "roadmap"
-          ],
-          "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
-        },
-        {
-          "category": "operations",
-          "jd_terms": [
-            "operations"
-          ],
-          "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-        },
-        {
-          "category": "documentation",
-          "jd_terms": [
-            "uat"
-          ],
-          "candidate_evidence": "SERCO: SOP design, testing and deployment"
-        }
-      ],
-      "potential_gaps": [],
-      "requirements_verified": false,
-      "verified_score": null,
-      "status": "REVIEW_REQUIRED",
-      "fresh_within_5_days": false,
-      "days_since_posting": 47.65,
+      "days_since_posting": 42.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1377,7 +1271,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 47.67,
+      "days_since_posting": 48.66,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1467,7 +1361,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 48.18,
+      "days_since_posting": 49.18,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1568,7 +1462,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 62.02,
+      "days_since_posting": 63.01,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1628,7 +1522,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 63.96,
+      "days_since_posting": 64.96,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1713,7 +1607,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 72.91,
+      "days_since_posting": 73.91,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1790,7 +1684,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 75.85,
+      "days_since_posting": 76.85,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1885,7 +1779,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 82.67,
+      "days_since_posting": 83.66,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1970,7 +1864,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 159.8,
+      "days_since_posting": 160.8,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2067,7 +1961,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 195.98,
+      "days_since_posting": 196.98,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -2151,7 +2045,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 203.04,
+      "days_since_posting": 204.04,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
@@ -2210,7 +2104,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 432.96,
+      "days_since_posting": 433.95,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",

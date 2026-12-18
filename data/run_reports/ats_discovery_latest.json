@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-17T08:41:56.296377+00:00",
+  "run_at_utc": "2026-12-18T08:35:47.545786+00:00",
   "engine": "github_actions_public_ats_v1",
   "source_boards_attempted": 56,
   "source_boards_succeeded": 24,
   "source_boards_failed": 32,
-  "raw_listings_seen": 4393,
-  "individual_screening_records": 4393,
+  "raw_listings_seen": 4350,
+  "individual_screening_records": 4350,
   "screening_reason_counts": {
     "jd_responsibilities": 7,
-    "role_not_relevant": 204,
-    "outside_target_locations": 4072,
-    "excluded_specialist_title": 91,
-    "title_and_jd": 14,
+    "role_not_relevant": 205,
+    "outside_target_locations": 4032,
+    "excluded_specialist_title": 88,
+    "title_and_jd": 13,
     "title": 5
   },
-  "location_eligible_jds_screened": 321,
-  "location_eligible_jds_with_500_plus_chars": 320,
-  "unique_role_location_candidates": 26,
-  "full_jds_with_accessible_text": 26,
-  "jd_evidence_maps_generated": 26,
+  "location_eligible_jds_screened": 318,
+  "location_eligible_jds_with_500_plus_chars": 316,
+  "unique_role_location_candidates": 25,
+  "full_jds_with_accessible_text": 25,
+  "jd_evidence_maps_generated": 25,
   "human_or_evidence_scored_full_jds": 0,
   "scored_strong": 0,
   "scored_possible": 0,
   "verified_matches": 0,
-  "review_required": 26,
+  "review_required": 25,
   "rejection_counts": {
-    "unrelated_or_unapproved_location": 4367,
+    "unrelated_or_unapproved_location": 4325,
     "invalid_record": 0
   },
   "coverage_target": 200,
@@ -37,13 +37,13 @@
       "source": "greenhouse",
       "board": "instawork",
       "status": "ok",
-      "count": 51
+      "count": 50
     },
     {
       "source": "greenhouse",
       "board": "reddit",
       "status": "ok",
-      "count": 180
+      "count": 175
     },
     {
       "source": "greenhouse",
@@ -130,25 +130,25 @@
       "source": "greenhouse",
       "board": "stripe",
       "status": "ok",
-      "count": 738
+      "count": 742
     },
     {
       "source": "greenhouse",
       "board": "databricks",
       "status": "ok",
-      "count": 771
+      "count": 752
     },
     {
       "source": "greenhouse",
       "board": "mongodb",
       "status": "ok",
-      "count": 449
+      "count": 450
     },
     {
       "source": "greenhouse",
       "board": "coursera",
       "status": "ok",
-      "count": 13
+      "count": 0
     },
     {
       "source": "greenhouse",
@@ -168,25 +168,25 @@
       "source": "greenhouse",
       "board": "duolingo",
       "status": "ok",
-      "count": 60
+      "count": 61
     },
     {
       "source": "greenhouse",
       "board": "okta",
       "status": "ok",
-      "count": 337
+      "count": 338
     },
     {
       "source": "greenhouse",
       "board": "twilio",
       "status": "ok",
-      "count": 105
+      "count": 108
     },
     {
       "source": "greenhouse",
       "board": "asana",
       "status": "ok",
-      "count": 119
+      "count": 116
     },
     {
       "source": "greenhouse",
@@ -198,19 +198,19 @@
       "source": "greenhouse",
       "board": "coinbase",
       "status": "ok",
-      "count": 225
+      "count": 223
     },
     {
       "source": "greenhouse",
       "board": "roblox",
       "status": "ok",
-      "count": 255
+      "count": 253
     },
     {
       "source": "greenhouse",
       "board": "gusto",
       "status": "ok",
-      "count": 89
+      "count": 79
     },
     {
       "source": "greenhouse",
@@ -223,7 +223,7 @@
       "source": "greenhouse",
       "board": "elastic",
       "status": "ok",
-      "count": 310
+      "count": 309
     },
     {
       "source": "greenhouse",
@@ -249,7 +249,7 @@
       "source": "greenhouse",
       "board": "deliveroo",
       "status": "ok",
-      "count": 188
+      "count": 189
     },
     {
       "source": "greenhouse",
@@ -262,13 +262,13 @@
       "source": "lever",
       "board": "Loop%20AI",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "source": "lever",
       "board": "cred",
       "status": "ok",
-      "count": 9
+      "count": 14
     },
     {
       "source": "lever",
@@ -322,7 +322,7 @@
       "source": "lever",
       "board": "porter",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "source": "lever",
@@ -402,5 +402,5 @@
       "count": 0
     }
   ],
-  "potential_fit_reviews": 22
+  "potential_fit_reviews": 21
 }
