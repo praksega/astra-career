@@ -1,7 +1,109 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:32:26.260825+00:00",
+  "updated_at": "2026-12-21T09:21:45.054037+00:00",
   "candidates": [
+    {
+      "id": "greenhouse:8505865",
+      "company_board": "okta",
+      "title": "Senior Engineering Technical Program Manager",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865",
+      "source": "greenhouse",
+      "source_date": "2026-12-21T03:59:36-05:00",
+      "date_source": "first_published",
+      "posting_date_verified": true,
+      "matched_keywords": [
+        "program manager",
+        "continuous improvement",
+        "program management",
+        "operational excellence"
+      ],
+      "matching_method": "title_and_jd",
+      "description_characters": 7724,
+      "jd_text_available_for_scoring": true,
+      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><span style=\"color: #333333;\"><strong>Title of Job:&nbsp; </strong>Senior<strong> </strong>Engineering Technical Program Manager, Product and Technology group.</span></p>\n<p><span style=\"color: #333333;\">&nbsp;</span></p>\n<p><span style=\"color: #333333;\"><strong>Position Description:</strong>&nbsp;</span></p>\n<p>&nbsp;</p>\n<p><span style=\"color: #333333;\">The Senior Engineering Technical Program Managers own and drive cross-functional initiatives, serving as the</span><span style=\"color: #434343;\"> point person for clarifying goals, overseeing execution plans to achieve them, and ensuring alignment an",
+      "jd_details": {
+        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865",
+        "full_description_available": true,
+        "responsibilities": [
+          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
+          "The Senior Engineering Technical Program Managers own and drive cross-functional initiatives, serving as the  point person for clarifying goals, overseeing execution plans to achieve them, and ensuring alignment and transparency with stakeholders and contributors.",
+          "In this role you will own, drive, and oversee  security initiatives within the Engineering organization, partnering with key stakeholders in Security, Compliance, and Product Management. You will be a contributor within the Engineering Infrastructure & Security TPM team, focused ",
+          "Job Duties and Responsibilities:",
+          "Structure, kick-off, and run security & compliance initiatives within the Engineering organization by clarifying goals, aligning on priorities, enabling and ensuring the execution of deliverables, defining program process flows, and providing continuous transparency.",
+          "Project manage security initiatives within and beyond Engineering, across multiple teams; taking a hands-on and proactive approach to unblock progress, introduce efficiencies, and provide workflow solutions."
+        ],
+        "qualifications": [
+          "In this role you will own, drive, and oversee  security initiatives within the Engineering organization, partnering with key stakeholders in Security, Compliance, and Product Management. You will be a contributor within the Engineering Infrastructure & Security TPM team, focused ",
+          "Anticipate and mitigate risks - by having close involvement with teams\u2019 goals and challenges, applying\u00a0past experience, and keeping in mind the big picture.",
+          "Experience collaborating with and influencing the leadership team in situations without authority and with ambiguity.",
+          "Minimum REQUIRED Knowledge, Skills, and Abilities:",
+          "Minimum 4 years of Engineering technical program management experience in a product\u00a0development environment \u2013 kicking off and managing cross-organizational\u00a0programs",
+          "Minimum 2 years of security related technical project management experience in a SaaS\u00a0product\u00a0development environment \u2013 working hand-in-hand with Engineers to deliver\u00a0security and compliance efforts"
+        ],
+        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
+        "extraction_method": "keyword_selected_source_paragraphs",
+        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
+      },
+      "status": "unscored_candidate",
+      "jd_evidence": {
+        "score": null,
+        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
+        "capability_categories_matched": 5,
+        "capability_evidence_coverage_pct": 71,
+        "evidence": [
+          {
+            "category": "reporting_analytics",
+            "jd_terms": [
+              "excel"
+            ],
+            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
+          },
+          {
+            "category": "process_improvement",
+            "jd_terms": [
+              "continuous improvement",
+              "operational excellence"
+            ],
+            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
+          },
+          {
+            "category": "stakeholders",
+            "jd_terms": [
+              "stakeholder",
+              "cross-functional",
+              "collaborat"
+            ],
+            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
+          },
+          {
+            "category": "program_delivery",
+            "jd_terms": [
+              "program management",
+              "project management",
+              "agile"
+            ],
+            "candidate_evidence": "Xeality: product roadmap and Agile delivery; SERCO: cross-team implementation"
+          },
+          {
+            "category": "documentation",
+            "jd_terms": [
+              "uat"
+            ],
+            "candidate_evidence": "SERCO: SOP design, testing and deployment"
+          }
+        ],
+        "potential_unverified_requirements": [],
+        "gap_status": "no_obvious_platform_gap_detected",
+        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "verification_reasons": [
+        "mandatory_requirements_not_verified",
+        "compensation_not_verified",
+        "minimum_80_percent_requirement_coverage_not_established"
+      ]
+    },
     {
       "id": "greenhouse:8354832",
       "company_board": "okta",
