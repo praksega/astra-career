@@ -1,53 +1,50 @@
 {
   "schema_version": 12,
-  "run_date": "2026-12-17",
-  "run_started_at_utc": "2026-12-17T02:26:40Z",
-  "run_started_at_ist": "2026-12-17T07:56:40+05:30",
+  "run_date": "2026-12-23",
+  "run_started_at_utc": "2026-12-23T02:26:56Z",
+  "run_started_at_ist": "2026-12-23T07:56:56+05:30",
   "coverage_status": "INCOMPLETE",
   "run_status": "PARTIAL",
   "discovery_breadth_status": "DISCOVERY_BREADTH_LOW",
   "milestones": {
     "INIT": {
-      "repository_reads": 2,
-      "read_success": 2,
-      "previous_report_sha": "d26f0bde5fa54e24e8ddd3fb06bf7427aa9c74f0"
+      "repository_reads": 5,
+      "read_success": 5,
+      "previous_report_sha": "5db3e538c18cd4e2ee2f5fd47c0be78b2fd9b382"
     },
     "DISCOVERY": {
-      "search_queries": 12,
+      "search_queries": 11,
       "search_batches": 2,
-      "raw_search_result_urls": 26,
+      "raw_search_result_urls": 31,
       "source_patterns_attempted": [
-        "job-boards.greenhouse.io",
-        "jobs.lever.co",
-        "jobs.ashbyhq.com",
-        "myworkdayjobs.com",
-        "jobs.smartrecruiters.com",
-        "linkedin.com",
-        "apply.workable.com",
-        "amazon.jobs",
-        "boards.greenhouse.io"
+        "general web",
+        "Lever",
+        "Ashby",
+        "Greenhouse",
+        "Workday",
+        "Workable",
+        "SmartRecruiters",
+        "LinkedIn"
       ],
       "source_patterns_with_returned_pages": [
-        "job-boards.greenhouse.io",
-        "jobs.lever.co",
-        "myworkdayjobs.com",
-        "jobs.smartrecruiters.com",
-        "linkedin.com",
-        "apply.workable.com",
-        "amazon.jobs"
+        "general web",
+        "Ashby",
+        "Greenhouse",
+        "Workday",
+        "SmartRecruiters",
+        "LinkedIn"
       ],
       "blocked_sources": []
     },
     "DEDUPE": {
-      "individual_vacancy_urls": 12,
-      "directory_urls": 3,
-      "linkedin_urls": 11
+      "individual_employer_vacancy_urls": 10,
+      "aggregator_unique_vacancies": 5,
+      "linkedin_original_posts": 4
     },
     "JD_VALIDATION": {
-      "direct_individual_open_attempts": 0,
-      "full_jds_read": 0,
-      "indexed_detailed_jds": 2,
-      "inaccessible_jds": null,
+      "direct_individual_open_attempts": 3,
+      "full_jds_read": 2,
+      "inaccessible_jds": 1,
       "pending_accessible_backlog": null,
       "review_coverage_percent": null
     },
@@ -58,7 +55,7 @@
     },
     "LINKEDIN": {
       "indexed_queries": 4,
-      "indexed_original_post_results": 11,
+      "indexed_original_post_results": 4,
       "direct_original_post_pages_opened": 0,
       "original_timestamps_verified": 0,
       "posts_published": 0
@@ -70,7 +67,7 @@
     },
     "FINAL": {
       "status": "PARTIAL",
-      "reason": "Low breadth; no independent full JD opens; private queue and other input files not read; no fresh verified matches."
+      "reason": "Low discovery breadth; incomplete screening and private queue persistence; no fresh verified matches."
     }
   },
   "applications": 0,
