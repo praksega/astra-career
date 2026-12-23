@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-22T09:19:23.836449+00:00",
+  "run_at_utc": "2026-12-23T08:57:28.912061+00:00",
   "engine": "github_actions_public_ats_v1",
   "source_boards_attempted": 56,
   "source_boards_succeeded": 24,
   "source_boards_failed": 32,
-  "raw_listings_seen": 4332,
-  "individual_screening_records": 4332,
+  "raw_listings_seen": 4298,
+  "individual_screening_records": 4298,
   "screening_reason_counts": {
     "jd_responsibilities": 7,
-    "role_not_relevant": 201,
-    "outside_target_locations": 4020,
-    "excluded_specialist_title": 87,
+    "role_not_relevant": 198,
+    "outside_target_locations": 3990,
+    "excluded_specialist_title": 86,
     "title_and_jd": 13,
     "title": 4
   },
-  "location_eligible_jds_screened": 312,
-  "location_eligible_jds_with_500_plus_chars": 310,
+  "location_eligible_jds_screened": 308,
+  "location_eligible_jds_with_500_plus_chars": 306,
   "unique_role_location_candidates": 24,
   "full_jds_with_accessible_text": 24,
   "jd_evidence_maps_generated": 24,
@@ -26,7 +26,7 @@
   "verified_matches": 0,
   "review_required": 24,
   "rejection_counts": {
-    "unrelated_or_unapproved_location": 4308,
+    "unrelated_or_unapproved_location": 4274,
     "invalid_record": 0
   },
   "coverage_target": 200,
@@ -43,7 +43,7 @@
       "source": "greenhouse",
       "board": "reddit",
       "status": "ok",
-      "count": 174
+      "count": 170
     },
     {
       "source": "greenhouse",
@@ -103,7 +103,7 @@
       "source": "greenhouse",
       "board": "slice",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "source": "greenhouse",
@@ -130,7 +130,7 @@
       "source": "greenhouse",
       "board": "stripe",
       "status": "ok",
-      "count": 731
+      "count": 727
     },
     {
       "source": "greenhouse",
@@ -142,7 +142,7 @@
       "source": "greenhouse",
       "board": "mongodb",
       "status": "ok",
-      "count": 449
+      "count": 446
     },
     {
       "source": "greenhouse",
@@ -174,31 +174,31 @@
       "source": "greenhouse",
       "board": "okta",
       "status": "ok",
-      "count": 336
+      "count": 327
     },
     {
       "source": "greenhouse",
       "board": "twilio",
       "status": "ok",
-      "count": 107
+      "count": 109
     },
     {
       "source": "greenhouse",
       "board": "asana",
       "status": "ok",
-      "count": 115
+      "count": 114
     },
     {
       "source": "greenhouse",
       "board": "brex",
       "status": "ok",
-      "count": 283
+      "count": 279
     },
     {
       "source": "greenhouse",
       "board": "coinbase",
       "status": "ok",
-      "count": 219
+      "count": 220
     },
     {
       "source": "greenhouse",
@@ -210,7 +210,7 @@
       "source": "greenhouse",
       "board": "gusto",
       "status": "ok",
-      "count": 82
+      "count": 83
     },
     {
       "source": "greenhouse",
@@ -223,7 +223,7 @@
       "source": "greenhouse",
       "board": "elastic",
       "status": "ok",
-      "count": 329
+      "count": 318
     },
     {
       "source": "greenhouse",
