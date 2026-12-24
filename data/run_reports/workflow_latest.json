@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "timestamp_utc": "2026-12-23T08:57:29.037540+00:00",
-  "run_id": "51292078762",
+  "timestamp_utc": "2026-12-24T09:06:24.259458+00:00",
+  "run_id": "51551877157",
   "attempt": "1",
-  "commit": "c04df8a88ec0e39bd00e0f10d75d4f578174a96d",
+  "commit": "0a7235b054086f9a228689cf5ca30e77741da0b8",
   "workflow": "Astra 08AM Discovery + Requirement Verification",
   "status": "SUCCESS",
   "steps": {
@@ -13,8 +13,8 @@
   },
   "report_present": true,
   "candidates_present": true,
-  "discovery_report_time": "2026-12-23T08:57:28.912061+00:00",
-  "raw_listings_seen": 4298,
+  "discovery_report_time": "2026-12-24T09:06:24.097748+00:00",
+  "raw_listings_seen": 4286,
   "candidate_count": 24,
   "candidates_awaiting_verification": 24,
   "verified_match_count": 0

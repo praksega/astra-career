@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-23T08:57:28.912061+00:00",
+  "run_at_utc": "2026-12-24T09:06:24.097748+00:00",
   "engine": "github_actions_public_ats_v1",
   "source_boards_attempted": 56,
-  "source_boards_succeeded": 24,
-  "source_boards_failed": 32,
-  "raw_listings_seen": 4298,
-  "individual_screening_records": 4298,
+  "source_boards_succeeded": 23,
+  "source_boards_failed": 33,
+  "raw_listings_seen": 4286,
+  "individual_screening_records": 4286,
   "screening_reason_counts": {
     "jd_responsibilities": 7,
-    "role_not_relevant": 198,
-    "outside_target_locations": 3990,
-    "excluded_specialist_title": 86,
+    "role_not_relevant": 196,
+    "outside_target_locations": 3984,
+    "excluded_specialist_title": 82,
     "title_and_jd": 13,
     "title": 4
   },
-  "location_eligible_jds_screened": 308,
-  "location_eligible_jds_with_500_plus_chars": 306,
+  "location_eligible_jds_screened": 302,
+  "location_eligible_jds_with_500_plus_chars": 300,
   "unique_role_location_candidates": 24,
   "full_jds_with_accessible_text": 24,
   "jd_evidence_maps_generated": 24,
@@ -26,7 +26,7 @@
   "verified_matches": 0,
   "review_required": 24,
   "rejection_counts": {
-    "unrelated_or_unapproved_location": 4274,
+    "unrelated_or_unapproved_location": 4262,
     "invalid_record": 0
   },
   "coverage_target": 200,
@@ -62,7 +62,7 @@
       "source": "greenhouse",
       "board": "airtable",
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     {
       "source": "greenhouse",
@@ -130,24 +130,25 @@
       "source": "greenhouse",
       "board": "stripe",
       "status": "ok",
-      "count": 727
+      "count": 725
     },
     {
       "source": "greenhouse",
       "board": "databricks",
       "status": "ok",
-      "count": 730
+      "count": 723
     },
     {
       "source": "greenhouse",
       "board": "mongodb",
       "status": "ok",
-      "count": 446
+      "count": 444
     },
     {
       "source": "greenhouse",
       "board": "coursera",
-      "status": "ok",
+      "status": "error",
+      "error": "HTTPError",
       "count": 0
     },
     {
@@ -174,43 +175,43 @@
       "source": "greenhouse",
       "board": "okta",
       "status": "ok",
-      "count": 327
+      "count": 326
     },
     {
       "source": "greenhouse",
       "board": "twilio",
       "status": "ok",
-      "count": 109
+      "count": 110
     },
     {
       "source": "greenhouse",
       "board": "asana",
       "status": "ok",
-      "count": 114
+      "count": 118
     },
     {
       "source": "greenhouse",
       "board": "brex",
       "status": "ok",
-      "count": 279
+      "count": 278
     },
     {
       "source": "greenhouse",
       "board": "coinbase",
       "status": "ok",
-      "count": 220
+      "count": 215
     },
     {
       "source": "greenhouse",
       "board": "roblox",
       "status": "ok",
-      "count": 257
+      "count": 256
     },
     {
       "source": "greenhouse",
       "board": "gusto",
       "status": "ok",
-      "count": 83
+      "count": 87
     },
     {
       "source": "greenhouse",
@@ -223,7 +224,7 @@
       "source": "greenhouse",
       "board": "elastic",
       "status": "ok",
-      "count": 318
+      "count": 315
     },
     {
       "source": "greenhouse",
@@ -249,7 +250,7 @@
       "source": "greenhouse",
       "board": "deliveroo",
       "status": "ok",
-      "count": 181
+      "count": 184
     },
     {
       "source": "greenhouse",
@@ -288,7 +289,7 @@
       "source": "lever",
       "board": "mindtickle",
       "status": "ok",
-      "count": 18
+      "count": 17
     },
     {
       "source": "lever",
