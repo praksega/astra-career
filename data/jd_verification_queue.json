@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:06:24.097748+00:00",
+  "updated_at": "2026-12-25T09:17:55.673767+00:00",
   "status": "REVIEW_REQUIRED",
-  "total": 24,
+  "total": 23,
   "verified": 0,
   "fresh_for_review": 1,
-  "older_or_unverified": 23,
+  "older_or_unverified": 22,
   "jobs": [
     {
       "job_id": "greenhouse:8505865",
@@ -78,7 +78,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": true,
-      "days_since_posting": 3.0,
+      "days_since_posting": 4.01,
       "verification_blockers": [
         "mandatory_requirements_not_individually_verified",
         "salary_not_confirmed"
@@ -170,7 +170,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 7.93,
+      "days_since_posting": 8.94,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -202,7 +202,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 12.97,
+      "days_since_posting": 13.98,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -297,7 +297,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 16.93,
+      "days_since_posting": 17.94,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -399,7 +399,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 21.97,
+      "days_since_posting": 22.98,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -477,7 +477,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 23.61,
+      "days_since_posting": 24.62,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -547,92 +547,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 30.17,
-      "verification_blockers": [
-        "original_posting_not_verified_within_5_days",
-        "mandatory_requirements_not_individually_verified",
-        "salary_not_confirmed"
-      ],
-      "blocking_checks": [
-        "all_mandatory_requirements",
-        "minimum_80_percent_evidence_coverage",
-        "seniority",
-        "specialized_skills",
-        "salary_fixed_at_least_12LPA_or_unknown",
-        "posting_date_within_5_days",
-        "official_link"
-      ]
-    },
-    {
-      "job_id": "greenhouse:8405211",
-      "company": "okta",
-      "title": "People Operations Specialist (Payroll & Compensation )",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
-      "posting_date": "2026-11-20T06:59:38-05:00",
-      "posting_date_verified": true,
-      "jd_source_available": true,
-      "jd_responsibilities": [
-        "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
-        "As a People Operations Specialist, you\u2019ll play a critical role in executing our Shared Services processes and programs supporting the Okta Compensation Team across regions. You will be covering our Global Compensation and Global Payroll landscape including but not limited to empl",
-        "In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administering thoughtful, business-critical and people-focused programs.",
-        "First line support in response to employee requests and queries on policies, processes, resources, etc. - triage, prioritize, and escalate as appropriate",
-        "New hires\u2019 onboarding audit to ensure the process is completed timely for payroll processing",
-        "Participate in training, review and improvement of new tasks/processes transitioned to People Operations as we expand the Shared Services support globally"
-      ],
-      "jd_qualifications": [
-        "In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administering thoughtful, business-critical and people-focused programs.",
-        "Support building Compensation and Payroll content and administrating knowledge articles",
-        "Apply learnings from previous experiences to future opportunities, continuously seeking ways to improve processes and outcomes.",
-        "Experience working in a high-growth organisation, with the ability to thrive in a fast-paced and dynamic environment.",
-        "Strong administrative, organisational, and problem-solving skills, with excellent attention to detail.",
-        "Adaptable to changing business requirements, priorities, and evolving processes."
-      ],
-      "candidate_evidence": [
-        {
-          "category": "reporting_analytics",
-          "jd_terms": [
-            "reporting",
-            "excel"
-          ],
-          "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-        },
-        {
-          "category": "process_improvement",
-          "jd_terms": [
-            "continuous improvement"
-          ],
-          "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-        },
-        {
-          "category": "automation",
-          "jd_terms": [
-            "ai tools"
-          ],
-          "candidate_evidence": "SERCO: seven operational automations"
-        },
-        {
-          "category": "stakeholders",
-          "jd_terms": [
-            "stakeholder",
-            "cross-functional",
-            "collaborat"
-          ],
-          "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-        },
-        {
-          "category": "operations",
-          "jd_terms": [
-            "operations"
-          ],
-          "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
-        }
-      ],
-      "potential_gaps": [],
-      "requirements_verified": false,
-      "verified_score": null,
-      "status": "REVIEW_REQUIRED",
-      "fresh_within_5_days": false,
-      "days_since_posting": 33.88,
+      "days_since_posting": 31.18,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -736,7 +651,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 33.88,
+      "days_since_posting": 34.89,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -830,7 +745,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 36.96,
+      "days_since_posting": 37.96,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -913,7 +828,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 38.1,
+      "days_since_posting": 39.11,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1008,7 +923,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 42.7,
+      "days_since_posting": 43.71,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1086,7 +1001,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 48.07,
+      "days_since_posting": 49.07,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1193,7 +1108,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 48.64,
+      "days_since_posting": 49.65,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1285,7 +1200,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 54.68,
+      "days_since_posting": 55.69,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1375,7 +1290,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 55.2,
+      "days_since_posting": 56.21,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1476,7 +1391,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 69.03,
+      "days_since_posting": 70.04,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1561,7 +1476,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 79.93,
+      "days_since_posting": 80.94,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1638,7 +1553,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 82.87,
+      "days_since_posting": 83.88,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1733,7 +1648,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 89.69,
+      "days_since_posting": 90.69,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1818,7 +1733,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 166.82,
+      "days_since_posting": 167.83,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1915,7 +1830,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 203.0,
+      "days_since_posting": 204.01,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",
@@ -1999,7 +1914,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 210.06,
+      "days_since_posting": 211.06,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "specialized_experience_not_confirmed",
@@ -2058,7 +1973,7 @@
       "verified_score": null,
       "status": "REVIEW_REQUIRED",
       "fresh_within_5_days": false,
-      "days_since_posting": 439.98,
+      "days_since_posting": 440.98,
       "verification_blockers": [
         "original_posting_not_verified_within_5_days",
         "mandatory_requirements_not_individually_verified",

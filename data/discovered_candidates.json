@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:06:24.097748+00:00",
+  "updated_at": "2026-12-25T09:17:55.673767+00:00",
   "candidates": [
     {
       "id": "greenhouse:8505865",
@@ -641,105 +641,6 @@
               "uat"
             ],
             "candidate_evidence": "SERCO: SOP design, testing and deployment"
-          }
-        ],
-        "potential_unverified_requirements": [],
-        "gap_status": "no_obvious_platform_gap_detected",
-        "notes": "Capability evidence is based on verified experience; no numerical ATS score or job-fit percentage assigned until all JD requirements, seniority, education and salary are individually verified."
-      },
-      "verification_status": "REVIEW_REQUIRED",
-      "verification_reasons": [
-        "mandatory_requirements_not_verified",
-        "compensation_not_verified",
-        "minimum_80_percent_requirement_coverage_not_established"
-      ]
-    },
-    {
-      "id": "greenhouse:8405211",
-      "company_board": "okta",
-      "title": "People Operations Specialist (Payroll & Compensation )",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
-      "source": "greenhouse",
-      "source_date": "2026-11-20T06:59:38-05:00",
-      "date_source": "first_published",
-      "posting_date_verified": true,
-      "matched_keywords": [
-        "operations specialist",
-        "operational efficiency",
-        "continuous improvement"
-      ],
-      "matching_method": "title_and_jd",
-      "description_characters": 5856,
-      "jd_text_available_for_scoring": true,
-      "description_excerpt": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>People Operations Specialist - Payroll &amp; Compensation&nbsp;</strong></p>\n<p>As a People Operations Specialist, you\u2019ll play a critical role in executing our Shared Services processes and programs supporting the Okta Compensation Team across regions. You will be covering our Global Compensation and Global Payroll landscape including but not limited to employee inquiries, annual programs, recognition programs, onboarding, audits and reporting.&nbsp;&nbsp;&nbsp;</p>\n<p>In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administe",
-      "jd_details": {
-        "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
-        "full_description_available": true,
-        "responsibilities": [
-          "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challeng",
-          "As a People Operations Specialist, you\u2019ll play a critical role in executing our Shared Services processes and programs supporting the Okta Compensation Team across regions. You will be covering our Global Compensation and Global Payroll landscape including but not limited to empl",
-          "In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administering thoughtful, business-critical and people-focused programs.",
-          "First line support in response to employee requests and queries on policies, processes, resources, etc. - triage, prioritize, and escalate as appropriate",
-          "New hires\u2019 onboarding audit to ensure the process is completed timely for payroll processing",
-          "Participate in training, review and improvement of new tasks/processes transitioned to People Operations as we expand the Shared Services support globally"
-        ],
-        "qualifications": [
-          "In your role, you will be exposed to, and have the ability to support in shaping the employee experience globally by administering thoughtful, business-critical and people-focused programs.",
-          "Support building Compensation and Payroll content and administrating knowledge articles",
-          "Apply learnings from previous experiences to future opportunities, continuously seeking ways to improve processes and outcomes.",
-          "Experience working in a high-growth organisation, with the ability to thrive in a fast-paced and dynamic environment.",
-          "Strong administrative, organisational, and problem-solving skills, with excellent attention to detail.",
-          "Adaptable to changing business requirements, priorities, and evolving processes."
-        ],
-        "overview": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are lookin",
-        "extraction_method": "keyword_selected_source_paragraphs",
-        "warning": "Summarized excerpts only; consult original employer JD for complete mandatory requirements."
-      },
-      "status": "unscored_candidate",
-      "jd_evidence": {
-        "score": null,
-        "score_status": "NOT_SCORED_REQUIREMENT_VALIDATION_NEEDED",
-        "capability_categories_matched": 5,
-        "capability_evidence_coverage_pct": 71,
-        "evidence": [
-          {
-            "category": "reporting_analytics",
-            "jd_terms": [
-              "reporting",
-              "excel"
-            ],
-            "candidate_evidence": "SERCO: Excel, SQL, Power BI; 33 outcome KPIs"
-          },
-          {
-            "category": "process_improvement",
-            "jd_terms": [
-              "continuous improvement"
-            ],
-            "candidate_evidence": "SERCO: workflow cycle-time improvement; Xeality: vendor onboarding improvement"
-          },
-          {
-            "category": "automation",
-            "jd_terms": [
-              "ai tools"
-            ],
-            "candidate_evidence": "SERCO: seven operational automations"
-          },
-          {
-            "category": "stakeholders",
-            "jd_terms": [
-              "stakeholder",
-              "cross-functional",
-              "collaborat"
-            ],
-            "candidate_evidence": "SERCO: employer coordination; Xeality: vendor collaboration"
-          },
-          {
-            "category": "operations",
-            "jd_terms": [
-              "operations"
-            ],
-            "candidate_evidence": "SERCO: workforce operations; Xeality: product operations"
           }
         ],
         "potential_unverified_requirements": [],
