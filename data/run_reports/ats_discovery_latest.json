@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "run_at_utc": "2026-12-25T09:17:55.673767+00:00",
+  "run_at_utc": "2026-12-26T08:53:06.660065+00:00",
   "engine": "github_actions_public_ats_v1",
   "source_boards_attempted": 56,
   "source_boards_succeeded": 23,
   "source_boards_failed": 33,
-  "raw_listings_seen": 4266,
-  "individual_screening_records": 4266,
+  "raw_listings_seen": 4265,
+  "individual_screening_records": 4265,
   "screening_reason_counts": {
     "jd_responsibilities": 7,
     "role_not_relevant": 196,
-    "outside_target_locations": 3968,
+    "outside_target_locations": 3967,
     "excluded_specialist_title": 79,
     "title_and_jd": 12,
     "title": 4
@@ -26,7 +26,7 @@
   "verified_matches": 0,
   "review_required": 23,
   "rejection_counts": {
-    "unrelated_or_unapproved_location": 4243,
+    "unrelated_or_unapproved_location": 4242,
     "invalid_record": 0
   },
   "coverage_target": 200,
@@ -205,7 +205,7 @@
       "source": "greenhouse",
       "board": "roblox",
       "status": "ok",
-      "count": 255
+      "count": 254
     },
     {
       "source": "greenhouse",
